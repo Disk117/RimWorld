@@ -91,7 +91,7 @@
   <ToDoList_Notification>通知</ToDoList_Notification>
   <ToDoList_Letter>信件</ToDoList_Letter>
   <ToDoList_Both>通知與信件</ToDoList_Both>
-  <ToDoList_IconCost>在背景建立名稱索引只需少量資源。開啟分類或搜尋時才會繪製候選圖示。</ToDoList_IconCost>
+  <ToDoList_IconCost>建立名稱索引會占用少量資源。僅在瀏覽分類或搜尋時繪製候選圖示。首次搜尋時會讀取已啟用模組的物品譯名。</ToDoList_IconCost>
   <ToDoList_UseIcons>啟用待辦事項的物品圖示</ToDoList_UseIcons>
   <ToDoList_AddIcon>物品圖示</ToDoList_AddIcon>
   <ToDoList_Icons>選擇物品圖示</ToDoList_Icons>

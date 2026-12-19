@@ -91,7 +91,7 @@
   <ToDoList_Notification>Notification</ToDoList_Notification>
   <ToDoList_Letter>Letter</ToDoList_Letter>
   <ToDoList_Both>Both</ToDoList_Both>
-  <ToDoList_IconCost>Indexing names in the background has a small performance cost. The picker draws icons only when you open a category or search.</ToDoList_IconCost>
+  <ToDoList_IconCost>Indexing names has a small performance cost. The picker draws icons when you browse or search. Your first search also loads translated item names from active mods.</ToDoList_IconCost>
   <ToDoList_UseIcons>Enable item icons for tasks</ToDoList_UseIcons>
   <ToDoList_AddIcon>Item icons</ToDoList_AddIcon>
   <ToDoList_Icons>Item icons</ToDoList_Icons>

@@ -1,6 +1,6 @@
-# Rebuild To-Do List 1.1.0 · 重新编译
+# Rebuild To-Do List 1.1.1 · 重新编译
 
-The 1.1.0 release was built on Windows using Roslyn 3.8.0-5.20604.10 (9ed4b774) from .NET SDK 5.0.102. The game executable reported file version 1.7.5041.1065. [Build-References.sha256](Build-References.sha256) lists the exact game reference files in compiler order. Use your own installed copy of RimWorld.
+The 1.1.1 release was built on Windows using Roslyn 3.8.0-5.20604.10 (9ed4b774) from .NET SDK 5.0.102. The game executable reported file version 1.7.5041.1065. [Build-References.sha256](Build-References.sha256) lists the exact game reference files in compiler order. Use your own installed copy of RimWorld.
 
 Run the commands in PowerShell from this directory, alongside `Source`. Set `$game` to the folder containing `Assembly-CSharp.dll`. The compiler writes to a new temporary folder. The commands do not install or load the resulting mod.
 
@@ -16,7 +16,7 @@ $references = foreach ($line in Get-Content -LiteralPath .\Build-References.sha2
     $expected = $Matches[1]
     $path = Join-Path $game $Matches[2]
     if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ne $expected) {
-        throw "Reference differs from the 1.1.0 build input at $path"
+        throw "Reference differs from the 1.1.1 build input at $path"
     }
     "/r:$path"
 }
@@ -29,12 +29,12 @@ $dll = Join-Path $output 'ToDoList.dll'
 if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
 $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $dll).Hash
 Write-Output "$hash  $dll"
-if ($hash -ne '8d1742c635c540187c252473852b94c2ebf87a44de3c5bd553521e5c2cbb3ca8') {
-    throw 'Output differs from the 1.1.0 Workshop release'
+if ($hash -ne '79ffa40aa61488045196b991f84cccdffd54f11b3fed59d57e2d488e069eb1af') {
+    throw 'Output differs from the 1.1.1 release'
 }
-Write-Output 'Matches the 1.1.0 Workshop DLL'
+Write-Output 'Matches the 1.1.1 release DLL'
 ```
 
-Game updates and compiler differences can affect the output. If a hash differs, compare the release version, toolchain and input files first. The [Workshop checksums](Workshop-1.1.0.sha256) use paths relative to the installed mod folder. You can check the DLL directly without installing a compiler by following the [README](README.md).
+Game updates and compiler differences can affect the output. If a hash differs, compare the release version, toolchain and input files first. The [release checksums](Release-1.1.1.sha256) use paths relative to the installed mod folder. You can check the DLL directly without installing a compiler by following the [README](README.md).
 
-游戏更新或编译器版本不同都可能影响结果。哈希值不一致时，请先核对模组版本、编译器和引用文件。如果只想核对工坊下载的 DLL，按[说明](README.md)操作即可，无需安装编译器。
+游戏更新或编译器版本不同都可能影响结果。哈希值不一致时，请先核对模组版本、编译器和引用文件。如果只想核对下载的 DLL，按[说明](README.md)操作即可，无需安装编译器。

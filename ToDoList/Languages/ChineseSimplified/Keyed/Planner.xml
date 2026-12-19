@@ -91,7 +91,7 @@
   <ToDoList_Notification>通知</ToDoList_Notification>
   <ToDoList_Letter>信件</ToDoList_Letter>
   <ToDoList_Both>通知和信件</ToDoList_Both>
-  <ToDoList_IconCost>后台索引名称的性能开销很小。仅在打开分类或搜索时绘制候选图标。</ToDoList_IconCost>
+  <ToDoList_IconCost>建立名称索引会占用少量资源。仅在浏览分类或搜索时绘制候选图标。首次搜索时会读取已启用模组的物品译名。</ToDoList_IconCost>
   <ToDoList_UseIcons>启用待办事项的物品图标</ToDoList_UseIcons>
   <ToDoList_AddIcon>物品图标</ToDoList_AddIcon>
   <ToDoList_Icons>选择物品图标</ToDoList_Icons>

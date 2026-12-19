@@ -227,14 +227,14 @@ namespace ToDoList.Planner
         private readonly HashSet<ThingDef> rejected=new HashSet<ThingDef>();
         private readonly Dictionary<string,string> saved=new Dictionary<string,string>();
         private readonly Dictionary<ModContentPack,string> versions=new Dictionary<ModContentPack,string>();
-        private readonly IconLanguages languages=new IconLanguages();
+        private IconLanguages languages;
         private readonly DefInjectionPackage original=LanguageDatabase.activeLanguage?.defInjections?.Find(x=>x.defType==typeof(ThingDef));
         private int restoreAt;
         private readonly System.WeakReference<Journal> journalRef;
         internal Journal owner => journalRef.TryGetTarget(out var value)?value:null;
         internal int Revision;
         internal int Count=>root.items.Count-root.invalid;
-        internal bool Complete=>Done && languages.Complete;
+        internal bool Complete=>Done && (languages==null || languages.Complete);
         internal int Loaded=>ready.Count;
         internal Catalog(Journal journal)
         {
@@ -325,10 +325,12 @@ namespace ToDoList.Planner
             foreach(var pair in saved)result.Add(pair.Key+"|"+pair.Value);
             return result;
         }
-        internal void Stop(){languages.Stop();}
+        internal void Stop(){languages?.Stop();}
         internal bool Matches(ThingDef def,string query)
         {
             if(query.Length==0)return true;
+            // Load alternate labels once, on the first nonempty icon search.
+            if(languages==null)languages=new IconLanguages();
             return terms[def].Contains(query) ||
                 (languages.labels!=null && languages.labels.TryGetValue(def.defName,out string synonyms) && synonyms.Contains(query)) ||
                 (PlannerSearch.extra.TryGetValue(def.defName,out string extra) && extra.Contains(query));
@@ -390,7 +392,7 @@ namespace ToDoList.Planner
         internal void Advance()
         {
             if(!IconBook.On)return;
-            if(languages.Poll())Revision++;
+            if(languages?.Poll()==true)Revision++;
             if(Done)return;
             long end=Stopwatch.GetTimestamp()+Stopwatch.Frequency/1000;
             int count=0;

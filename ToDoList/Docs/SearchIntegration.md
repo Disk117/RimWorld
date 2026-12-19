@@ -1,6 +1,6 @@
 # To-Do List · Search integration / 跨语言搜索接入
 
-RimWorld 1.7 · ToDoList.Planner 1.1.0 · English / 简体中文 / 繁體中文
+RimWorld 1.7 · ToDoList.Planner 1.1.1 · English / 简体中文 / 繁體中文
 
 ## What works automatically / 自动识别
 
@@ -97,7 +97,7 @@ Aliases are session-wide. Register them once per launch. Save files store select
 
 ## 可直接转发给其他作者的接入说明
 
-请为本模组增加对 待办清单 1.1.0 的可选搜索支持。参考 Docs/SearchIntegration.md，在模组加载后通过反射绑定 PlannerSearch。为已有 ThingDef 添加缺失的英、简、繁译名或常用简称，并在 SettingsCategory 中接入 SettingsTitle。保留原版标题和独立运行能力。请验证三种语言下的别名、连字符与空格搜索，并确认移除待办清单后仍能正常打开设置。
+请为本模组增加对 待办清单 1.1.1 的可选搜索支持。参考 Docs/SearchIntegration.md，在模组加载后通过反射绑定 PlannerSearch。为已有 ThingDef 添加缺失的英、简、繁译名或常用简称，并在 SettingsCategory 中接入 SettingsTitle。保留原版标题和独立运行能力。请验证三种语言下的别名、连字符与空格搜索，并确认移除待办清单后仍能正常打开设置。
 
 
 

@@ -1,0 +1,45 @@
+name: Publish To-Do List 1.1.0 and 1.1.1
+on:
+  push:
+    branches: [todolist-downloads]
+    paths: ['.github/workflows/todolist-110-111.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'Disk117/RimWorld'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify the two install archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in ToDoList_1.1.0.zip ToDoList_1.1.1.zip; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$file?ref=$GITHUB_SHA" > "$file"
+          done
+          echo 'c5c281ded365c802d0479c3fcf0031f14b5b03f2427cfc275f950985e32218ff  ToDoList_1.1.0.zip' > ToDoList_1.1.0.zip.sha256
+          echo '72ab421298301bf203d322dd10fb8befef8bd1594a0f87df0693603afb8bae99  ToDoList_1.1.1.zip' > ToDoList_1.1.1.zip.sha256
+          sha256sum -c ToDoList_1.1.0.zip.sha256
+          sha256sum -c ToDoList_1.1.1.zip.sha256
+      - name: Release both packages against their original source commits
+        shell: bash
+        run: |
+          set -euo pipefail
+          publish() {
+            local version="$1" source="$2" latest="$3" notes="$4"
+            local tag="todolist-v$version" file="ToDoList_$version.zip"
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "Skipping existing release $tag"
+              return
+            fi
+            gh release create "$tag" "$file" "$file.sha256" --target "$source" --latest="$latest" \
+              --title "To-Do List $version" --notes "$notes Download $file for the playable mod. The automatic source archives contain the code for this version."
+          }
+          publish 1.1.0 76a610858e188e91f1a99f663356ecd89c05bdc13548da37f7f52d7abd0621a9 false 'RimWorld 1.7. Resize the pinned panel freely and jump to linked targets with the gold crosshair. 置顶面板支持自由调整大小，可直接点击金色准星跳转至关联目标。'
+          publish 1.1.1 52bbc00a5671b43ed7c8985bf1f9b4fca71adf8eda537d075616a84873527343 true 'RimWorld 1.7. Loads translated item names on the first icon search and includes DLL verification instructions. No specific antivirus detection has been confirmed. 首次搜索图标时才读取物品译名，新增 DLL 校验说明。'

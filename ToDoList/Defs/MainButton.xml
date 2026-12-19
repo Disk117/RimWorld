@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef>
+    <defName>ToDoList</defName>
+    <label>to-do list</label>
+    <description>Open or close your to-do list. Right-click to show or hide pinned lists.</description>
+    <order>75</order>
+    <minimized>true</minimized>
+    <buttonVisible>true</buttonVisible>
+    <iconPath>UI/ToDoList/Checklist</iconPath>
+    <workerClass>ToDoList.Planner.ChecklistButton</workerClass>
+    <validWithoutMap>true</validWithoutMap>
+    <closesWorldView>false</closesWorldView>
+    <canBeTutorDenied>false</canBeTutorDenied>
+  </MainButtonDef>
+</Defs>

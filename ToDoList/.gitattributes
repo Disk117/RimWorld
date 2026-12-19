@@ -1,0 +1,2 @@
+# Keep the release source and text byte-identical on checkout.
+* -text

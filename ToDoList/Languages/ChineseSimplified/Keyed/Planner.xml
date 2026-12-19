@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ToDoList_Title>待办清单</ToDoList_Title>
+  <ToDoList_Inbox>默认清单</ToDoList_Inbox>
+  <ToDoList_AllTasks>全部事项</ToDoList_AllTasks>
+  <ToDoList_Flagged>重要事项</ToDoList_Flagged>
+  <ToDoList_Reminders>定时事项</ToDoList_Reminders>
+  <ToDoList_Lists>我的清单</ToDoList_Lists>
+  <ToDoList_Open>待办</ToDoList_Open>
+  <ToDoList_Done>已完成</ToDoList_Done>
+  <ToDoList_All>全部</ToDoList_All>
+  <ToDoList_Progress>已完成 {VALUE}</ToDoList_Progress>
+  <ToDoList_Panel>置顶面板</ToDoList_Panel>
+  <ToDoList_PinHelp>显示或隐藏置顶面板。若还没有置顶清单，则置顶当前清单。</ToDoList_PinHelp>
+  <ToDoList_Pin>置顶清单</ToDoList_Pin>
+  <ToDoList_Pinned>取消置顶</ToDoList_Pinned>
+  <ToDoList_Close>关闭</ToDoList_Close>
+  <ToDoList_Cancel>取消</ToDoList_Cancel>
+  <ToDoList_Add>添加</ToDoList_Add>
+  <ToDoList_Save>保存</ToDoList_Save>
+  <ToDoList_NewList>新建清单</ToDoList_NewList>
+  <ToDoList_EditList>编辑清单</ToDoList_EditList>
+  <ToDoList_ListName>清单名称</ToDoList_ListName>
+  <ToDoList_ListMenu>清单选项</ToDoList_ListMenu>
+  <ToDoList_NewTask>新建事项</ToDoList_NewTask>
+  <ToDoList_TaskTitle>要做什么？</ToDoList_TaskTitle>
+  <ToDoList_Detailed>添加事项并设置备注、提醒或关联目标</ToDoList_Detailed>
+  <ToDoList_Search>搜索当前视图</ToDoList_Search>
+  <ToDoList_Reset>清空搜索</ToDoList_Reset>
+  <ToDoList_Quick>添加到“{VALUE}”… 按回车确认</ToDoList_Quick>
+  <ToDoList_Hint>点击事项进行编辑，点击旗帜切换优先级。</ToDoList_Hint>
+  <ToDoList_Empty>在上方输入第一条事项，或在下方粘贴清单。</ToDoList_Empty>
+  <ToDoList_NoMatch>当前视图没有符合条件的事项。</ToDoList_NoMatch>
+  <ToDoList_CaughtUp>待办事项已全部完成。</ToDoList_CaughtUp>
+  <ToDoList_Paste>批量粘贴</ToDoList_Paste>
+  <ToDoList_PasteHint>每行一条，添加到“{VALUE}”。</ToDoList_PasteHint>
+  <ToDoList_Count>将添加 {VALUE} 条事项</ToDoList_Count>
+  <ToDoList_Manual>手动排序</ToDoList_Manual>
+  <ToDoList_Priority>按优先级</ToDoList_Priority>
+  <ToDoList_Time>按时间</ToDoList_Time>
+  <ToDoList_Normal>普通</ToDoList_Normal>
+  <ToDoList_Important>重要</ToDoList_Important>
+  <ToDoList_Urgent>紧急</ToDoList_Urgent>
+  <ToDoList_Cycle>切换优先级</ToDoList_Cycle>
+  <ToDoList_Up>上移</ToDoList_Up>
+  <ToDoList_Down>下移</ToDoList_Down>
+  <ToDoList_Move>移至其他清单…</ToDoList_Move>
+  <ToDoList_Actions>事项选项</ToDoList_Actions>
+  <ToDoList_Edit>编辑事项</ToDoList_Edit>
+  <ToDoList_Complete>标记为已完成</ToDoList_Complete>
+  <ToDoList_Reopen>恢复为待办</ToDoList_Reopen>
+  <ToDoList_Notes>备注</ToDoList_Notes>
+  <ToDoList_Alarm>提醒时间</ToDoList_Alarm>
+  <ToDoList_Off>不提醒</ToDoList_Off>
+  <ToDoList_Keep>保留原提醒</ToDoList_Keep>
+  <ToDoList_Once>仅一次</ToDoList_Once>
+  <ToDoList_Repeat>重复提醒</ToDoList_Repeat>
+  <ToDoList_Every>每隔 {VALUE} 提醒一次，直到事项完成。</ToDoList_Every>
+  <ToDoList_AlarmHint>按游戏时间提醒，完成后停止。</ToDoList_AlarmHint>
+  <ToDoList_Alert>待办提醒 · {VALUE}</ToDoList_Alert>
+  <ToDoList_Hours>{VALUE}小时</ToDoList_Hours>
+  <ToDoList_Days>{VALUE}天</ToDoList_Days>
+  <ToDoList_Link>关联选中目标</ToDoList_Link>
+  <ToDoList_NoLink>未关联目标</ToDoList_NoLink>
+  <ToDoList_LinkHelp>先在地图上选中一个或多个角色、建筑或物品，再点击关联。</ToDoList_LinkHelp>
+  <ToDoList_Pick>请先在地图上选中角色、建筑或物品。</ToDoList_Pick>
+  <ToDoList_Unlink>解除所有关联</ToDoList_Unlink>
+  <ToDoList_Jump>跳转至 {VALUE}</ToDoList_Jump>
+  <ToDoList_JumpNext>跳转至下一个目标 · {VALUE}</ToDoList_JumpNext>
+  <ToDoList_Unavailable>找不到关联目标或其所在位置。</ToDoList_Unavailable>
+  <ToDoList_DeleteTask>删除事项</ToDoList_DeleteTask>
+  <ToDoList_DeleteList>删除清单</ToDoList_DeleteList>
+  <ToDoList_Clear>清除已完成事项</ToDoList_Clear>
+  <ToDoList_ConfirmClear>删除“{VALUE}”中所有已完成的事项？</ToDoList_ConfirmClear>
+  <ToDoList_ConfirmTask>删除事项“{VALUE}”？</ToDoList_ConfirmTask>
+  <ToDoList_ConfirmList>删除清单“{VALUE}”及其中所有事项？</ToDoList_ConfirmList>
+  <ToDoList_NeedTask>请先输入事项。</ToDoList_NeedTask>
+  <ToDoList_NeedList>请输入清单名称。</ToDoList_NeedList>
+  <ToDoList_Duplicate>已有同名清单。</ToDoList_Duplicate>
+  <ToDoList_Fold>收起或展开面板</ToDoList_Fold>
+  <ToDoList_Size>点击后拖动右下角，调整面板大小。</ToDoList_Size>
+  <ToDoList_FinishResize>再次点击，结束调整。</ToDoList_FinishResize>
+  <ToDoList_ResizeGrip>拖动这里调整面板大小。</ToDoList_ResizeGrip>
+  <ToDoList_Hide>隐藏面板。右键点击底栏清单图标可重新显示。</ToDoList_Hide>
+  <ToDoList_OpenList>打开此清单</ToDoList_OpenList>
+  <ToDoList_CurrentList>当前清单：</ToDoList_CurrentList>
+  <ToDoList_PriorityLabel>优先级：</ToDoList_PriorityLabel>
+  <ToDoList_Limit>时限</ToDoList_Limit>
+  <ToDoList_NoLimit>不限时</ToDoList_NoLimit>
+  <ToDoList_Delivery>提醒方式</ToDoList_Delivery>
+  <ToDoList_Notification>通知</ToDoList_Notification>
+  <ToDoList_Letter>信件</ToDoList_Letter>
+  <ToDoList_Both>通知和信件</ToDoList_Both>
+  <ToDoList_IconCost>后台索引名称的性能开销很小。仅在打开分类或搜索时绘制候选图标。</ToDoList_IconCost>
+  <ToDoList_UseIcons>启用待办事项的物品图标</ToDoList_UseIcons>
+  <ToDoList_AddIcon>物品图标</ToDoList_AddIcon>
+  <ToDoList_Icons>选择物品图标</ToDoList_Icons>
+  <ToDoList_AllIcons>全部图标</ToDoList_AllIcons>
+  <ToDoList_IconSearch>搜索所有图标，支持中英文</ToDoList_IconSearch>
+  <ToDoList_RemoveIcon>右键移除“{VALUE}”</ToDoList_RemoveIcon>
+  <ToDoList_Six>每条事项最多添加 6 个图标。</ToDoList_Six>
+  <ToDoList_Apply>完成</ToDoList_Apply>
+  <ToDoList_IconCount>已索引{VALUE}个图标</ToDoList_IconCount>
+  <ToDoList_Indexing>正在索引… {VALUE}%</ToDoList_Indexing>
+  <ToDoList_Misc>杂项</ToDoList_Misc>
+  <ToDoList_Buildings>建筑</ToDoList_Buildings>
+  <ToDoList_Plants>植物</ToDoList_Plants>
+  <ToDoList_Pawns>角色</ToDoList_Pawns>
+  <ToDoList_Clothing>服装</ToDoList_Clothing>
+  <ToDoList_Weapons>武器</ToDoList_Weapons>
+  <ToDoList_Medicines>药品</ToDoList_Medicines>
+  <ToDoList_Food>食物</ToDoList_Food>
+  <ToDoList_Materials>原料</ToDoList_Materials>
+  <ToDoList_OneHour>1小时</ToDoList_OneHour>
+  <ToDoList_UnderHour>不到1小时</ToDoList_UnderHour>
+  <ToDoList_Left>剩余{VALUE}</ToDoList_Left>
+  <ToDoList_Overdue>已逾期{VALUE}</ToDoList_Overdue>
+  <ToDoList_ExpiredNow>已到期</ToDoList_ExpiredNow>
+  <ToDoList_Upcoming>{VALUE}后提醒</ToDoList_Upcoming>
+  <ToDoList_Ago>{VALUE}前已提醒</ToDoList_Ago>
+  <ToDoList_Now>提醒时间已到</ToDoList_Now>
+  <ToDoList_Age>已过{VALUE}</ToDoList_Age>
+  <ToDoList_LetterTitle>待办 · {VALUE}</ToDoList_LetterTitle>
+  <ToDoList_JustExpired>逾期不到1小时</ToDoList_JustExpired>
+  <ToDoList_OneDay>{VALUE}天</ToDoList_OneDay>
+  <ToDoList_ModDescription>左键点击底栏的清单图标打开待办清单，右键显示或隐藏置顶面板。可置顶整份清单，也可只置顶其中几项。
+
+每条事项可关联多个角色、建筑或物品，单独设置优先级、时限及提醒。提醒方式可选通知、信件或两者同时发送。
+
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。</ToDoList_ModDescription>
+  <ToDoList_Settings>待办清单设置</ToDoList_Settings>
+  <ToDoList_Transparency>置顶面板透明度  {VALUE}%</ToDoList_Transparency>
+  <ToDoList_PinTask>置顶此事项。面板中将只显示本清单内置顶的事项。</ToDoList_PinTask>
+  <ToDoList_UnpinTask>取消置顶。取消最后一条置顶事项后，面板将显示整份清单。</ToDoList_UnpinTask>
+  <ToDoList_Hidden>（另有{VALUE}项已隐藏）</ToDoList_Hidden>
+  <ToDoList_OneHidden>（另有{VALUE}项已隐藏）</ToDoList_OneHidden>
+  <ToDoList_OneOther>和其他{VALUE}个目标</ToDoList_OneOther>
+  <ToDoList_Others>和其他{VALUE}个目标</ToDoList_Others>
+  <ToDoList_RemoveHint>右键点击已选图标即可移除。</ToDoList_RemoveHint>
+  <ToDoList_PickGroup>选择分类或输入关键词后显示图标。</ToDoList_PickGroup>
+  <ToDoList_Reindex>重建图标索引</ToDoList_Reindex>
+  <ToDoList_Results>找到{VALUE}个</ToDoList_Results>
+  <ToDoList_LoadFirst>载入存档后自动建立图标索引。</ToDoList_LoadFirst>
+  <ToDoList_PauseCreate>新建事项时自动暂停游戏</ToDoList_PauseCreate>
+  <ToDoList_ColonyPawns>殖民地成员</ToDoList_ColonyPawns>
+</LanguageData>

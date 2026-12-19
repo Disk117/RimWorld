@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ToDoList_Title>待辦清單</ToDoList_Title>
+  <ToDoList_Inbox>預設清單</ToDoList_Inbox>
+  <ToDoList_AllTasks>全部事項</ToDoList_AllTasks>
+  <ToDoList_Flagged>重要事項</ToDoList_Flagged>
+  <ToDoList_Reminders>計時事項</ToDoList_Reminders>
+  <ToDoList_Lists>我的清單</ToDoList_Lists>
+  <ToDoList_Open>待辦</ToDoList_Open>
+  <ToDoList_Done>已完成</ToDoList_Done>
+  <ToDoList_All>全部</ToDoList_All>
+  <ToDoList_Progress>已完成 {VALUE}</ToDoList_Progress>
+  <ToDoList_Panel>置頂面板</ToDoList_Panel>
+  <ToDoList_PinHelp>顯示或隱藏置頂面板。若還沒有置頂清單，則置頂目前的清單。</ToDoList_PinHelp>
+  <ToDoList_Pin>置頂清單</ToDoList_Pin>
+  <ToDoList_Pinned>取消置頂</ToDoList_Pinned>
+  <ToDoList_Close>關閉</ToDoList_Close>
+  <ToDoList_Cancel>取消</ToDoList_Cancel>
+  <ToDoList_Add>新增</ToDoList_Add>
+  <ToDoList_Save>儲存</ToDoList_Save>
+  <ToDoList_NewList>新增清單</ToDoList_NewList>
+  <ToDoList_EditList>編輯清單</ToDoList_EditList>
+  <ToDoList_ListName>清單名稱</ToDoList_ListName>
+  <ToDoList_ListMenu>清單選項</ToDoList_ListMenu>
+  <ToDoList_NewTask>新增事項</ToDoList_NewTask>
+  <ToDoList_TaskTitle>要做什麼？</ToDoList_TaskTitle>
+  <ToDoList_Detailed>新增事項並設定備註、提醒或關聯目標</ToDoList_Detailed>
+  <ToDoList_Search>搜尋目前檢視</ToDoList_Search>
+  <ToDoList_Reset>清除搜尋</ToDoList_Reset>
+  <ToDoList_Quick>新增至「{VALUE}」… 按 Enter 確認</ToDoList_Quick>
+  <ToDoList_Hint>點選事項進行編輯，點選旗幟切換優先順序。</ToDoList_Hint>
+  <ToDoList_Empty>在上方輸入第一個事項，或在下方貼上清單。</ToDoList_Empty>
+  <ToDoList_NoMatch>目前沒有符合條件的事項。</ToDoList_NoMatch>
+  <ToDoList_CaughtUp>待辦事項已全部完成。</ToDoList_CaughtUp>
+  <ToDoList_Paste>批次貼上</ToDoList_Paste>
+  <ToDoList_PasteHint>每行一個事項，新增至「{VALUE}」。</ToDoList_PasteHint>
+  <ToDoList_Count>將新增 {VALUE} 個事項</ToDoList_Count>
+  <ToDoList_Manual>手動排序</ToDoList_Manual>
+  <ToDoList_Priority>依優先順序</ToDoList_Priority>
+  <ToDoList_Time>依時間</ToDoList_Time>
+  <ToDoList_Normal>一般</ToDoList_Normal>
+  <ToDoList_Important>重要</ToDoList_Important>
+  <ToDoList_Urgent>緊急</ToDoList_Urgent>
+  <ToDoList_Cycle>切換優先順序</ToDoList_Cycle>
+  <ToDoList_Up>上移</ToDoList_Up>
+  <ToDoList_Down>下移</ToDoList_Down>
+  <ToDoList_Move>移至其他清單…</ToDoList_Move>
+  <ToDoList_Actions>事項選項</ToDoList_Actions>
+  <ToDoList_Edit>編輯事項</ToDoList_Edit>
+  <ToDoList_Complete>標示為已完成</ToDoList_Complete>
+  <ToDoList_Reopen>恢復為待辦</ToDoList_Reopen>
+  <ToDoList_Notes>備註</ToDoList_Notes>
+  <ToDoList_Alarm>提醒時間</ToDoList_Alarm>
+  <ToDoList_Off>不提醒</ToDoList_Off>
+  <ToDoList_Keep>保留原提醒</ToDoList_Keep>
+  <ToDoList_Once>僅一次</ToDoList_Once>
+  <ToDoList_Repeat>重複提醒</ToDoList_Repeat>
+  <ToDoList_Every>每隔 {VALUE} 提醒一次，直到事項完成。</ToDoList_Every>
+  <ToDoList_AlarmHint>依遊戲時間提醒，完成後停止。</ToDoList_AlarmHint>
+  <ToDoList_Alert>待辦提醒 · {VALUE}</ToDoList_Alert>
+  <ToDoList_Hours>{VALUE}小時</ToDoList_Hours>
+  <ToDoList_Days>{VALUE}天</ToDoList_Days>
+  <ToDoList_Link>關聯選取目標</ToDoList_Link>
+  <ToDoList_NoLink>未關聯目標</ToDoList_NoLink>
+  <ToDoList_LinkHelp>先在地圖上選取一個或多個角色、建築或物品，再點選關聯。</ToDoList_LinkHelp>
+  <ToDoList_Pick>請先在地圖上選取角色、建築或物品。</ToDoList_Pick>
+  <ToDoList_Unlink>解除所有關聯</ToDoList_Unlink>
+  <ToDoList_Jump>跳至 {VALUE}</ToDoList_Jump>
+  <ToDoList_JumpNext>跳至下一個目標 · {VALUE}</ToDoList_JumpNext>
+  <ToDoList_Unavailable>找不到關聯目標或其所在位置。</ToDoList_Unavailable>
+  <ToDoList_DeleteTask>刪除事項</ToDoList_DeleteTask>
+  <ToDoList_DeleteList>刪除清單</ToDoList_DeleteList>
+  <ToDoList_Clear>清除已完成事項</ToDoList_Clear>
+  <ToDoList_ConfirmClear>刪除「{VALUE}」中所有已完成的事項？</ToDoList_ConfirmClear>
+  <ToDoList_ConfirmTask>刪除事項「{VALUE}」？</ToDoList_ConfirmTask>
+  <ToDoList_ConfirmList>刪除清單「{VALUE}」及其中所有事項？</ToDoList_ConfirmList>
+  <ToDoList_NeedTask>請先輸入事項。</ToDoList_NeedTask>
+  <ToDoList_NeedList>請輸入清單名稱。</ToDoList_NeedList>
+  <ToDoList_Duplicate>已有同名清單。</ToDoList_Duplicate>
+  <ToDoList_Fold>收合或展開面板</ToDoList_Fold>
+  <ToDoList_Size>點選後拖曳右下角，調整面板大小。</ToDoList_Size>
+  <ToDoList_FinishResize>再次點選，結束調整。</ToDoList_FinishResize>
+  <ToDoList_ResizeGrip>拖曳這裡調整面板大小。</ToDoList_ResizeGrip>
+  <ToDoList_Hide>隱藏面板。右鍵點選底欄清單圖示可重新顯示。</ToDoList_Hide>
+  <ToDoList_OpenList>開啟此清單</ToDoList_OpenList>
+  <ToDoList_CurrentList>目前清單：</ToDoList_CurrentList>
+  <ToDoList_PriorityLabel>優先順序：</ToDoList_PriorityLabel>
+  <ToDoList_Limit>時限</ToDoList_Limit>
+  <ToDoList_NoLimit>不限時</ToDoList_NoLimit>
+  <ToDoList_Delivery>提醒方式</ToDoList_Delivery>
+  <ToDoList_Notification>通知</ToDoList_Notification>
+  <ToDoList_Letter>信件</ToDoList_Letter>
+  <ToDoList_Both>通知與信件</ToDoList_Both>
+  <ToDoList_IconCost>在背景建立名稱索引只需少量資源。開啟分類或搜尋時才會繪製候選圖示。</ToDoList_IconCost>
+  <ToDoList_UseIcons>啟用待辦事項的物品圖示</ToDoList_UseIcons>
+  <ToDoList_AddIcon>物品圖示</ToDoList_AddIcon>
+  <ToDoList_Icons>選擇物品圖示</ToDoList_Icons>
+  <ToDoList_AllIcons>所有圖示</ToDoList_AllIcons>
+  <ToDoList_IconSearch>搜尋所有圖示，支援中英文</ToDoList_IconSearch>
+  <ToDoList_RemoveIcon>右鍵移除「{VALUE}」</ToDoList_RemoveIcon>
+  <ToDoList_Six>每項待辦事項最多可加入 6 個圖示。</ToDoList_Six>
+  <ToDoList_Apply>完成</ToDoList_Apply>
+  <ToDoList_IconCount>已建立{VALUE}個圖示的索引</ToDoList_IconCount>
+  <ToDoList_Indexing>正在建立索引… {VALUE}%</ToDoList_Indexing>
+  <ToDoList_Misc>雜項</ToDoList_Misc>
+  <ToDoList_Buildings>建築</ToDoList_Buildings>
+  <ToDoList_Plants>植物</ToDoList_Plants>
+  <ToDoList_Pawns>角色</ToDoList_Pawns>
+  <ToDoList_Clothing>服裝</ToDoList_Clothing>
+  <ToDoList_Weapons>武器</ToDoList_Weapons>
+  <ToDoList_Medicines>藥品</ToDoList_Medicines>
+  <ToDoList_Food>食物</ToDoList_Food>
+  <ToDoList_Materials>原料</ToDoList_Materials>
+  <ToDoList_OneHour>1小時</ToDoList_OneHour>
+  <ToDoList_UnderHour>不到1小時</ToDoList_UnderHour>
+  <ToDoList_Left>剩餘{VALUE}</ToDoList_Left>
+  <ToDoList_Overdue>已逾期{VALUE}</ToDoList_Overdue>
+  <ToDoList_ExpiredNow>已到期</ToDoList_ExpiredNow>
+  <ToDoList_Upcoming>{VALUE}後提醒</ToDoList_Upcoming>
+  <ToDoList_Ago>{VALUE}前已提醒</ToDoList_Ago>
+  <ToDoList_Now>提醒時間已到</ToDoList_Now>
+  <ToDoList_Age>已過{VALUE}</ToDoList_Age>
+  <ToDoList_LetterTitle>待辦 · {VALUE}</ToDoList_LetterTitle>
+  <ToDoList_JustExpired>逾期不到1小時</ToDoList_JustExpired>
+  <ToDoList_OneDay>{VALUE}天</ToDoList_OneDay>
+  <ToDoList_ModDescription>左鍵點選底欄的清單圖示開啟待辦清單，右鍵顯示或隱藏置頂面板。可置頂整份清單，也可只置頂其中幾項。
+
+每項待辦事項可關聯多個角色、建築或物品，分別設定優先順序、時限及提醒。提醒方式可選擇通知、信件或兩者同時傳送。
+
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。</ToDoList_ModDescription>
+  <ToDoList_Settings>待辦清單設定</ToDoList_Settings>
+  <ToDoList_Transparency>置頂面板透明度  {VALUE}%</ToDoList_Transparency>
+  <ToDoList_PinTask>置頂此事項。面板中將只顯示這份清單內置頂的事項。</ToDoList_PinTask>
+  <ToDoList_UnpinTask>取消置頂。取消最後一項置頂事項後，面板將顯示整份清單。</ToDoList_UnpinTask>
+  <ToDoList_Hidden>（另有{VALUE}項已隱藏）</ToDoList_Hidden>
+  <ToDoList_OneHidden>（另有{VALUE}項已隱藏）</ToDoList_OneHidden>
+  <ToDoList_OneOther>和其他{VALUE}個目標</ToDoList_OneOther>
+  <ToDoList_Others>和其他{VALUE}個目標</ToDoList_Others>
+  <ToDoList_RemoveHint>右鍵點選已選圖示即可移除。</ToDoList_RemoveHint>
+  <ToDoList_PickGroup>選擇分類或輸入關鍵字後顯示圖示。</ToDoList_PickGroup>
+  <ToDoList_Reindex>重建圖示索引</ToDoList_Reindex>
+  <ToDoList_Results>找到{VALUE}個</ToDoList_Results>
+  <ToDoList_LoadFirst>載入存檔後自動建立圖示索引。</ToDoList_LoadFirst>
+  <ToDoList_PauseCreate>新增待辦事項時自動暫停遊戲</ToDoList_PauseCreate>
+  <ToDoList_ColonyPawns>殖民地成員</ToDoList_ColonyPawns>
+</LanguageData>

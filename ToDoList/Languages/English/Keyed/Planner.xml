@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ToDoList_Title>To-Do List</ToDoList_Title>
+  <ToDoList_Inbox>Inbox</ToDoList_Inbox>
+  <ToDoList_AllTasks>All tasks</ToDoList_AllTasks>
+  <ToDoList_Flagged>Flagged</ToDoList_Flagged>
+  <ToDoList_Reminders>Timed tasks</ToDoList_Reminders>
+  <ToDoList_Lists>MY LISTS</ToDoList_Lists>
+  <ToDoList_Open>Open</ToDoList_Open>
+  <ToDoList_Done>Done</ToDoList_Done>
+  <ToDoList_All>All</ToDoList_All>
+  <ToDoList_Progress>{VALUE} completed</ToDoList_Progress>
+  <ToDoList_Panel>Pinned</ToDoList_Panel>
+  <ToDoList_PinHelp>Show or hide the pinned panel. If no lists are pinned, pin the current list.</ToDoList_PinHelp>
+  <ToDoList_Pin>Pin list</ToDoList_Pin>
+  <ToDoList_Pinned>Unpin</ToDoList_Pinned>
+  <ToDoList_Close>Close</ToDoList_Close>
+  <ToDoList_Cancel>Cancel</ToDoList_Cancel>
+  <ToDoList_Add>Add</ToDoList_Add>
+  <ToDoList_Save>Save</ToDoList_Save>
+  <ToDoList_NewList>New list</ToDoList_NewList>
+  <ToDoList_EditList>Edit list</ToDoList_EditList>
+  <ToDoList_ListName>List name</ToDoList_ListName>
+  <ToDoList_ListMenu>List options</ToDoList_ListMenu>
+  <ToDoList_NewTask>New task</ToDoList_NewTask>
+  <ToDoList_TaskTitle>What needs doing?</ToDoList_TaskTitle>
+  <ToDoList_Detailed>Add a task with notes, a reminder or a link</ToDoList_Detailed>
+  <ToDoList_Search>Search this view</ToDoList_Search>
+  <ToDoList_Reset>Clear search</ToDoList_Reset>
+  <ToDoList_Quick>Add to {VALUE}… (Enter)</ToDoList_Quick>
+  <ToDoList_Hint>Click a task to edit it. Click the flag to change priority.</ToDoList_Hint>
+  <ToDoList_Empty>Type your first task above or paste a list below.</ToDoList_Empty>
+  <ToDoList_NoMatch>No tasks in this view.</ToDoList_NoMatch>
+  <ToDoList_CaughtUp>All caught up.</ToDoList_CaughtUp>
+  <ToDoList_Paste>Paste tasks</ToDoList_Paste>
+  <ToDoList_PasteHint>One task per line. Add to {VALUE}.</ToDoList_PasteHint>
+  <ToDoList_Count>Tasks to add  ·  {VALUE}</ToDoList_Count>
+  <ToDoList_Manual>Manual</ToDoList_Manual>
+  <ToDoList_Priority>Priority</ToDoList_Priority>
+  <ToDoList_Time>By time</ToDoList_Time>
+  <ToDoList_Normal>Normal</ToDoList_Normal>
+  <ToDoList_Important>Important</ToDoList_Important>
+  <ToDoList_Urgent>Urgent</ToDoList_Urgent>
+  <ToDoList_Cycle>Change priority</ToDoList_Cycle>
+  <ToDoList_Up>Move up</ToDoList_Up>
+  <ToDoList_Down>Move down</ToDoList_Down>
+  <ToDoList_Move>Move to list…</ToDoList_Move>
+  <ToDoList_Actions>Task options</ToDoList_Actions>
+  <ToDoList_Edit>Edit task</ToDoList_Edit>
+  <ToDoList_Complete>Mark complete</ToDoList_Complete>
+  <ToDoList_Reopen>Reopen task</ToDoList_Reopen>
+  <ToDoList_Notes>Notes</ToDoList_Notes>
+  <ToDoList_Alarm>Remind me in</ToDoList_Alarm>
+  <ToDoList_Off>No reminder</ToDoList_Off>
+  <ToDoList_Keep>Keep schedule</ToDoList_Keep>
+  <ToDoList_Once>Once</ToDoList_Once>
+  <ToDoList_Repeat>Repeat</ToDoList_Repeat>
+  <ToDoList_Every>Repeat every {VALUE} until the task is complete.</ToDoList_Every>
+  <ToDoList_AlarmHint>Reminders use game time and stop when you complete the task.</ToDoList_AlarmHint>
+  <ToDoList_Alert>Reminder — {VALUE}</ToDoList_Alert>
+  <ToDoList_Hours>{VALUE} hours</ToDoList_Hours>
+  <ToDoList_Days>{VALUE} days</ToDoList_Days>
+  <ToDoList_Link>Link selection</ToDoList_Link>
+  <ToDoList_NoLink>No linked target</ToDoList_NoLink>
+  <ToDoList_LinkHelp>Select one or more pawns, buildings or items on the map before linking.</ToDoList_LinkHelp>
+  <ToDoList_Pick>Select at least one pawn, building or item on the map.</ToDoList_Pick>
+  <ToDoList_Unlink>Remove all links</ToDoList_Unlink>
+  <ToDoList_Jump>Jump to {VALUE}</ToDoList_Jump>
+  <ToDoList_JumpNext>Jump to next target · {VALUE}</ToDoList_JumpNext>
+  <ToDoList_Unavailable>The linked target and its location are unavailable.</ToDoList_Unavailable>
+  <ToDoList_DeleteTask>Delete task</ToDoList_DeleteTask>
+  <ToDoList_DeleteList>Delete list</ToDoList_DeleteList>
+  <ToDoList_Clear>Clear completed tasks</ToDoList_Clear>
+  <ToDoList_ConfirmClear>Delete all completed tasks in “{VALUE}”?</ToDoList_ConfirmClear>
+  <ToDoList_ConfirmTask>Delete “{VALUE}”?</ToDoList_ConfirmTask>
+  <ToDoList_ConfirmList>Delete “{VALUE}” and all its tasks?</ToDoList_ConfirmList>
+  <ToDoList_NeedTask>Enter a task first.</ToDoList_NeedTask>
+  <ToDoList_NeedList>Enter a list name.</ToDoList_NeedList>
+  <ToDoList_Duplicate>That list name is already in use.</ToDoList_Duplicate>
+  <ToDoList_Fold>Collapse or expand the panel</ToDoList_Fold>
+  <ToDoList_Size>Resize the panel. Click here, then drag the lower-right corner.</ToDoList_Size>
+  <ToDoList_FinishResize>Click again to finish resizing.</ToDoList_FinishResize>
+  <ToDoList_ResizeGrip>Drag to resize the panel.</ToDoList_ResizeGrip>
+  <ToDoList_Hide>Hide panel. Right-click the bottom checklist to show it again.</ToDoList_Hide>
+  <ToDoList_OpenList>Open this list</ToDoList_OpenList>
+  <ToDoList_CurrentList>Current list:</ToDoList_CurrentList>
+  <ToDoList_PriorityLabel>Priority:</ToDoList_PriorityLabel>
+  <ToDoList_Limit>Time limit</ToDoList_Limit>
+  <ToDoList_NoLimit>No time limit</ToDoList_NoLimit>
+  <ToDoList_Delivery>Reminder type</ToDoList_Delivery>
+  <ToDoList_Notification>Notification</ToDoList_Notification>
+  <ToDoList_Letter>Letter</ToDoList_Letter>
+  <ToDoList_Both>Both</ToDoList_Both>
+  <ToDoList_IconCost>Indexing names in the background has a small performance cost. The picker draws icons only when you open a category or search.</ToDoList_IconCost>
+  <ToDoList_UseIcons>Enable item icons for tasks</ToDoList_UseIcons>
+  <ToDoList_AddIcon>Item icons</ToDoList_AddIcon>
+  <ToDoList_Icons>Item icons</ToDoList_Icons>
+  <ToDoList_AllIcons>All icons</ToDoList_AllIcons>
+  <ToDoList_IconSearch>Search all icons in English or Chinese</ToDoList_IconSearch>
+  <ToDoList_RemoveIcon>Right-click to remove {VALUE}</ToDoList_RemoveIcon>
+  <ToDoList_Six>You can add up to six icons per task.</ToDoList_Six>
+  <ToDoList_Apply>Done</ToDoList_Apply>
+  <ToDoList_IconCount>{VALUE} icons indexed</ToDoList_IconCount>
+  <ToDoList_Indexing>Indexing… {VALUE}%</ToDoList_Indexing>
+  <ToDoList_Misc>Miscellaneous</ToDoList_Misc>
+  <ToDoList_Buildings>Buildings</ToDoList_Buildings>
+  <ToDoList_Plants>Plants</ToDoList_Plants>
+  <ToDoList_Pawns>Pawns</ToDoList_Pawns>
+  <ToDoList_Clothing>Apparel</ToDoList_Clothing>
+  <ToDoList_Weapons>Weapons</ToDoList_Weapons>
+  <ToDoList_Medicines>Medicine</ToDoList_Medicines>
+  <ToDoList_Food>Food</ToDoList_Food>
+  <ToDoList_Materials>Materials</ToDoList_Materials>
+  <ToDoList_OneHour>1 hour</ToDoList_OneHour>
+  <ToDoList_UnderHour>under 1 hour</ToDoList_UnderHour>
+  <ToDoList_Left>{VALUE} left</ToDoList_Left>
+  <ToDoList_Overdue>Overdue by {VALUE}</ToDoList_Overdue>
+  <ToDoList_ExpiredNow>Expired</ToDoList_ExpiredNow>
+  <ToDoList_Upcoming>In {VALUE}</ToDoList_Upcoming>
+  <ToDoList_Ago>{VALUE} ago</ToDoList_Ago>
+  <ToDoList_Now>Due now</ToDoList_Now>
+  <ToDoList_Age>Elapsed {VALUE}</ToDoList_Age>
+  <ToDoList_LetterTitle>Task — {VALUE}</ToDoList_LetterTitle>
+  <ToDoList_JustExpired>Expired under 1 h ago</ToDoList_JustExpired>
+  <ToDoList_OneDay>{VALUE} day</ToDoList_OneDay>
+  <ToDoList_ModDescription>Left-click the checklist on the bottom bar to open your lists. Right-click to show or hide the pinned panel. Pin an entire list or just the tasks you want to see.
+
+Link tasks to pawns, buildings or items. Set priorities and deadlines, then choose notifications, letters or both.
+
+Created with assistance from GPT-6.3 Astra. MIT License.</ToDoList_ModDescription>
+  <ToDoList_Settings>To-Do List settings</ToDoList_Settings>
+  <ToDoList_Transparency>Pinned panel transparency  {VALUE}%</ToDoList_Transparency>
+  <ToDoList_PinTask>Pin this task. Only pinned tasks from this list will appear in the panel.</ToDoList_PinTask>
+  <ToDoList_UnpinTask>Unpin this task. Unpin the last one to show the full list.</ToDoList_UnpinTask>
+  <ToDoList_Hidden>(and {VALUE} other tasks hidden)</ToDoList_Hidden>
+  <ToDoList_OneHidden>({VALUE} other task hidden)</ToDoList_OneHidden>
+  <ToDoList_OneOther> and {VALUE} other</ToDoList_OneOther>
+  <ToDoList_Others> and {VALUE} others</ToDoList_Others>
+  <ToDoList_RemoveHint>Right-click a selected icon to remove it.</ToDoList_RemoveHint>
+  <ToDoList_PickGroup>Choose a category or enter a search to load its icons.</ToDoList_PickGroup>
+  <ToDoList_Reindex>Rebuild icon index</ToDoList_Reindex>
+  <ToDoList_Results>Found {VALUE}</ToDoList_Results>
+  <ToDoList_LoadFirst>Load a game to index icons.</ToDoList_LoadFirst>
+  <ToDoList_PauseCreate>Pause while creating tasks</ToDoList_PauseCreate>
+  <ToDoList_ColonyPawns>Colony pawns</ToDoList_ColonyPawns>
+</LanguageData>

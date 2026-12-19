@@ -21,7 +21,7 @@ jobs:
         run: |
           set -euo pipefail
           for file in ToDoList_1.1.0.zip ToDoList_1.1.1.zip; do
-            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$file?ref=$GITHUB_SHA" > "$file"
+            curl -fsSL --retry 3 -o "$file" "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/$file"
           done
           echo 'c5c281ded365c802d0479c3fcf0031f14b5b03f2427cfc275f950985e32218ff  ToDoList_1.1.0.zip' > ToDoList_1.1.0.zip.sha256
           echo '72ab421298301bf203d322dd10fb8befef8bd1594a0f87df0693603afb8bae99  ToDoList_1.1.1.zip' > ToDoList_1.1.1.zip.sha256

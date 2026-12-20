@@ -1,0 +1,17 @@
+[h1]动物护甲重绘[/h1]
+重新绘制了 Animal Apparel 的动物板甲、防弹夹克、骑士护甲及配套头盔。根据动物的体型和朝向调整护甲轮廓和头盔位置，保留原有的防护数值、制作配方和研究要求。
+
+[h2]适用动物[/h2]
+[list]
+[*]覆盖原版及《奥德赛》的 38 种动物，包括座狼和敲击兽。
+[*]启用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856]Alpha Animals[/url] 后，另有 51 种动物拥有专属护甲贴图，其中 40 种为新增支持。
+[*]可穿戴的护甲因动物而异。部分动物可佩戴头盔。骑士护甲和骑士头盔需要《皇权》。
+[/list]
+
+[h2]加载顺序[/h2]
+需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513825850]Animal Apparel: Framework[/url] 和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513849448]Animal Apparel: Basic Armor[/url]。请将本模组排在两者之后。若同时使用 Alpha Animals，也请将本模组排在它之后。
+
+原护甲由 Ingendum 制作。Alpha Animals 由 Sarg Bjornson 和 AFriend 制作。补丁和贴图随模组提供，MIT 许可证仅适用于本模组的原创内容。
+
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。[url=https://github.com/Disk117/RimWorld/tree/main/AnimalArmorRefit]Open Source[/url]
+Support zhCN, zhTW, enUS

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li IfModActive="sarg.alphaanimals">AlphaAnimals</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty">Royalty</li>
+    <li IfModActiveAll="sarg.alphaanimals,Ludeon.RimWorld.Royalty">AlphaRoyalty</li>
+    <li IfModNotActive="AnimalArmorBasic.zh">Simplified</li>
+    <li IfModActive="Ludeon.RimWorld.Royalty" IfModNotActive="AnimalArmorBasic.zh">SimplifiedRoyalty</li>
+  </v1.7>
+</loadFolders>

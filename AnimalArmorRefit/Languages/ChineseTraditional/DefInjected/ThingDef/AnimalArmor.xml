@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Apparel_PlateArmor_Animal.label>動物板甲</Apparel_PlateArmor_Animal.label>
+  <Apparel_PlateArmor_Animal.description>動物用的厚重板甲。層疊的金屬甲片沿軀幹排列，護住要害和四肢。</Apparel_PlateArmor_Animal.description>
+  <Apparel_FlakJacket_Animal.label>動物防彈夾克</Apparel_FlakJacket_Animal.label>
+  <Apparel_FlakJacket_Animal.description>在厚實的襯墊中縫入護板，兼顧防護與活動自由。</Apparel_FlakJacket_Animal.description>
+  <Apparel_SimpleHelmet_Animal.label>動物簡易頭盔</Apparel_SimpleHelmet_Animal.label>
+  <Apparel_SimpleHelmet_Animal.description>為動物打造的簡易頭盔，可保護部分頭部。</Apparel_SimpleHelmet_Animal.description>
+  <Apparel_AdvancedHelmet_Animal.label>動物防彈頭盔</Apparel_AdvancedHelmet_Animal.label>
+  <Apparel_AdvancedHelmet_Animal.description>以複合材料加固的輕型頭盔，可保護部分頭部，對鈍器的防護較弱。</Apparel_AdvancedHelmet_Animal.description>
+</LanguageData>

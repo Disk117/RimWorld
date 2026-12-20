@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_AdvancedHelmet_Animal"]/apparel/tags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_AdvancedHelmet_Animal"]/apparel/tags</xpath>
+      <value>
+        <li>defNameAA_ArcticLion</li>
+        <li>defNameAA_Gallatross</li>
+        <li>defNameAA_GallatrossMoribund</li>
+        <li>defNameAA_Groundrunner</li>
+        <li>defNameAA_SandLion</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_FlakJacket_Animal"]/apparel/tags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_FlakJacket_Animal"]/apparel/tags</xpath>
+      <value>
+        <li>defNameAA_ArcticLion</li>
+        <li>defNameAA_Behemoth</li>
+        <li>defNameAA_BlackScarab</li>
+        <li>defNameAA_BlackSpelopede</li>
+        <li>defNameAA_BlackSpider</li>
+        <li>defNameAA_BlizzariskClutchMother</li>
+        <li>defNameAA_ChameleonYak</li>
+        <li>defNameAA_ChemfuelMyrmidon</li>
+        <li>defNameAA_CrepuscularBeetle</li>
+        <li>defNameAA_CrystallineCaracal</li>
+        <li>defNameAA_DarkVandal</li>
+        <li>defNameAA_Darkbeast</li>
+        <li>defNameAA_DesertAve</li>
+        <li>defNameAA_DunealiskClutchMother</li>
+        <li>defNameAA_DuskProwler</li>
+        <li>defNameAA_Erin</li>
+        <li>defNameAA_FeraliskClutchMother</li>
+        <li>defNameAA_FrostAve</li>
+        <li>defNameAA_FrostLynx</li>
+        <li>defNameAA_FrostboundBehemoth</li>
+        <li>defNameAA_Frostling</li>
+        <li>defNameAA_Frostmite</li>
+        <li>defNameAA_Gallatross</li>
+        <li>defNameAA_GallatrossMoribund</li>
+        <li>defNameAA_Genix</li>
+        <li>defNameAA_GreyCoatedMouflon</li>
+        <li>defNameAA_Groundrunner</li>
+        <li>defNameAA_IronhuskBeetle</li>
+        <li>defNameAA_Lockjaw</li>
+        <li>defNameAA_MammothWorm</li>
+        <li>defNameAA_MeadowAve</li>
+        <li>defNameAA_MegaLouse</li>
+        <li>defNameAA_NightAve</li>
+        <li>defNameAA_NightRam</li>
+        <li>defNameAA_PhoenixOwlcat</li>
+        <li>defNameAA_Ravager</li>
+        <li>defNameAA_RayHound</li>
+        <li>defNameAA_RipperHound</li>
+        <li>defNameAA_RoughPlatedMonitor</li>
+        <li>defNameAA_RoyalAve</li>
+        <li>defNameAA_SandLion</li>
+        <li>defNameAA_ShockGoat</li>
+        <li>defNameAA_Skiphound</li>
+        <li>defNameAA_Thermadon</li>
+        <li>defNameAA_Thunderbeast</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_PlateArmor_Animal"]/apparel/tags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_PlateArmor_Animal"]/apparel/tags</xpath>
+      <value>
+        <li>defNameAA_Animalisk</li>
+        <li>defNameAA_ArcticLion</li>
+        <li>defNameAA_Behemoth</li>
+        <li>defNameAA_BlackScarab</li>
+        <li>defNameAA_BlackSpelopede</li>
+        <li>defNameAA_BlackSpider</li>
+        <li>defNameAA_Blizzarisk</li>
+        <li>defNameAA_BlizzariskClutchMother</li>
+        <li>defNameAA_ChameleonYak</li>
+        <li>defNameAA_ChemfuelMyrmidon</li>
+        <li>defNameAA_Cinderlisk</li>
+        <li>defNameAA_CrepuscularBeetle</li>
+        <li>defNameAA_CrystallineCaracal</li>
+        <li>defNameAA_DarkVandal</li>
+        <li>defNameAA_Darkbeast</li>
+        <li>defNameAA_DesertAve</li>
+        <li>defNameAA_Dunealisk</li>
+        <li>defNameAA_DunealiskClutchMother</li>
+        <li>defNameAA_DuskProwler</li>
+        <li>defNameAA_Erin</li>
+        <li>defNameAA_Feralisk</li>
+        <li>defNameAA_FeraliskClutchMother</li>
+        <li>defNameAA_FrostAve</li>
+        <li>defNameAA_FrostLynx</li>
+        <li>defNameAA_FrostboundBehemoth</li>
+        <li>defNameAA_Frostling</li>
+        <li>defNameAA_Frostmite</li>
+        <li>defNameAA_Gallatross</li>
+        <li>defNameAA_GallatrossMoribund</li>
+        <li>defNameAA_Genix</li>
+        <li>defNameAA_GreyCoatedMouflon</li>
+        <li>defNameAA_Groundrunner</li>
+        <li>defNameAA_IronhuskBeetle</li>
+        <li>defNameAA_Junglelisk</li>
+        <li>defNameAA_Lockjaw</li>
+        <li>defNameAA_MammothWorm</li>
+        <li>defNameAA_MeadowAve</li>
+        <li>defNameAA_MegaLouse</li>
+        <li>defNameAA_NightAve</li>
+        <li>defNameAA_NightRam</li>
+        <li>defNameAA_PhoenixOwlcat</li>
+        <li>defNameAA_Ravager</li>
+        <li>defNameAA_RayHound</li>
+        <li>defNameAA_RipperHound</li>
+        <li>defNameAA_RoughPlatedMonitor</li>
+        <li>defNameAA_RoyalAve</li>
+        <li>defNameAA_SandLion</li>
+        <li>defNameAA_ShockGoat</li>
+        <li>defNameAA_Skiphound</li>
+        <li>defNameAA_Thermadon</li>
+        <li>defNameAA_Thunderbeast</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_SimpleHelmet_Animal"]/apparel/tags</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Apparel_SimpleHelmet_Animal"]/apparel/tags</xpath>
+      <value>
+        <li>defNameAA_ArcticLion</li>
+        <li>defNameAA_Gallatross</li>
+        <li>defNameAA_GallatrossMoribund</li>
+        <li>defNameAA_Groundrunner</li>
+        <li>defNameAA_SandLion</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnRenderTreeDef[defName="VEF_GraphicByTerrainRenderTree"]/root/children/li[tagDef="Body"]/children[not(li[tagDef="AnimalApparel"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/PawnRenderTreeDef[defName="VEF_GraphicByTerrainRenderTree"]/root/children/li[tagDef="Body"]/children[not(li[tagDef="AnimalApparel"])]</xpath>
+      <value>
+        <li>
+          <debugLabel>Animal apparel root</debugLabel>
+          <tagDef>AnimalApparel</tagDef>
+          <useGraphic>false</useGraphic>
+          <baseLayer>70</baseLayer>
+        </li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

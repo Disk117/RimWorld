@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Animal Apparel - Armor Refit</name>
+  <author>Disk117</author>
+  <packageId>Disk117.AnimalArmorRefit</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>重新绘制了 Animal Apparel 的动物板甲、防弹夹克、骑士护甲及配套头盔。根据动物的体型和朝向调整护甲轮廓和头盔位置，保留原有的防护数值、制作配方和研究要求。
+
+覆盖原版及《奥德赛》的 38 种动物，包括座狼和敲击兽。启用 Alpha Animals 后，另有 51 种动物拥有专属护甲贴图，其中 40 种为新增支持。可穿戴的护甲因动物而异。部分动物可佩戴头盔。骑士护甲和骑士头盔需要《皇权》。
+
+需要 Animal Apparel: Framework 和 Animal Apparel: Basic Armor。请将本模组排在两者之后。若同时使用 Alpha Animals，也请将本模组排在它之后。
+
+原护甲由 Ingendum 制作。Alpha Animals 由 Sarg Bjornson 和 AFriend 制作。补丁和贴图随模组提供，MIT 许可证仅适用于本模组的原创内容。
+
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。
+
+重新繪製 Animal Apparel 的動物板甲、防彈夾克、重騎兵裝甲和配套頭盔。依動物的體型與朝向調整護甲輪廓和頭盔位置，保留原有的防護數值、製作配方和研究需求。
+
+涵蓋原版及《奧德賽》的 38 種動物，包括座狼和獨角獸。啟用 Alpha Animals 後，另有 51 種動物擁有專屬護甲貼圖，其中 40 種為新增支援。可穿戴的護甲因動物而異。部分動物可佩戴頭盔。重騎兵裝甲和重騎兵頭盔需要《皇權》。
+
+需要 Animal Apparel: Framework 和 Animal Apparel: Basic Armor。請將本模組排在兩者之後。若同時使用 Alpha Animals，也請將本模組排在它之後。
+
+原護甲由 Ingendum 製作。Alpha Animals 由 Sarg Bjornson 和 AFriend 製作。補丁與貼圖隨模組提供，MIT 授權僅適用於本模組的原創內容。
+
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。
+
+Redraws Animal Apparel’s plate armor, flak jackets, cataphract armor and helmets to fit each animal’s build and facing. Armor ratings, recipes and research requirements stay the same.
+
+Covers 38 animals from Core and Odyssey, including wargs and thrumbos. With Alpha Animals, another 51 species have fitted armor. This adds support for 40 species and updates the art for 11 others. Available armor varies by species. Only some animals can wear helmets. Cataphract armor and helmets require Royalty.
+
+Requires Animal Apparel: Framework and Animal Apparel: Basic Armor. Load this mod after both, and after Alpha Animals if you use it.
+
+Original armor by Ingendum. Alpha Animals by Sarg Bjornson and AFriend. This package includes the XML patches and textures. The MIT license covers original contributions to this mod.
+
+Created with assistance from GPT-6.3 Astra. MIT License.
+
+Open Source
+https://github.com/Disk117/RimWorld/tree/main/AnimalArmorRefit
+Support zhCN, zhTW, enUS</description>
+  <modDependencies>
+    <li>
+      <packageId>Ingendum.AnimalApparelFramework</packageId>
+      <displayName>Animal Apparel: Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3513825850</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ingendum.AnimalArmorBasic</packageId>
+      <displayName>Animal Apparel: Basic Armor</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3513849448</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Ingendum.AnimalApparelFramework</li>
+    <li>Ingendum.AnimalArmorBasic</li>
+    <li>sarg.alphaanimals</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+  </loadAfter>
+</ModMetaData>

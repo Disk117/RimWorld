@@ -1,0 +1,18 @@
+[h1]Animal Apparel - Armor Refit[/h1]
+Redraws Animal Apparel’s plate armor, flak jackets, cataphract armor and helmets to fit each animal’s build and facing. Armor ratings, recipes and research requirements stay the same.
+
+[h2]Supported animals[/h2]
+[list]
+[*]Covers 38 animals from Core and Odyssey, including wargs and thrumbos.
+[*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856]Alpha Animals[/url], another 51 species have fitted armor. This adds support for 40 species and updates the art for 11 others.
+[*]Available armor varies by species. Only some animals can wear helmets. Cataphract armor and helmets require Royalty.
+[/list]
+
+[h2]Load order[/h2]
+Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513825850]Animal Apparel: Framework[/url] and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513849448]Animal Apparel: Basic Armor[/url]. Load this mod after both, and after Alpha Animals if you use it.
+
+Original armor by Ingendum. Alpha Animals by Sarg Bjornson and AFriend. This package includes the XML patches and textures. The MIT license covers original contributions to this mod.
+
+Created with assistance from GPT-6.3 Astra. MIT License. [url=https://github.com/Disk117/RimWorld/tree/main/AnimalArmorRefit]Open Source[/url]
+
+Support zhCN, zhTW, enUS

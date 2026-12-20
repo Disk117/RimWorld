@@ -1,0 +1,17 @@
+[h1]動物護甲重繪[/h1]
+重新繪製 Animal Apparel 的動物板甲、防彈夾克、重騎兵裝甲和配套頭盔。依動物的體型與朝向調整護甲輪廓和頭盔位置，保留原有的防護數值、製作配方和研究需求。
+
+[h2]適用動物[/h2]
+[list]
+[*]涵蓋原版及《奧德賽》的 38 種動物，包括座狼和獨角獸。
+[*]啟用 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1541721856]Alpha Animals[/url] 後，另有 51 種動物擁有專屬護甲貼圖，其中 40 種為新增支援。
+[*]可穿戴的護甲因動物而異。部分動物可佩戴頭盔。重騎兵裝甲和重騎兵頭盔需要《皇權》。
+[/list]
+
+[h2]載入順序[/h2]
+需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513825850]Animal Apparel: Framework[/url] 和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513849448]Animal Apparel: Basic Armor[/url]。請將本模組排在兩者之後。若同時使用 Alpha Animals，也請將本模組排在它之後。
+
+原護甲由 Ingendum 製作。Alpha Animals 由 Sarg Bjornson 和 AFriend 製作。補丁與貼圖隨模組提供，MIT 授權僅適用於本模組的原創內容。
+
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/main/AnimalArmorRefit]Open Source[/url]
+Support zhCN, zhTW, enUS

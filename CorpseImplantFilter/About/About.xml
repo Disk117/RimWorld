@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Corpse Implant Filter</name>
+  <author>Disk117</author>
+  <packageId>Disk117.CorpseImplantFilter</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>在「尸体」分类下增加两项筛选，方便把装有可拆卸义肢、仿生体或其他植入物的尸体单独存放，也能避免在取出植入物之前将尸体焚化。
+
+储存区和货架默认两项都勾选。想在拆卸设备旁留一块专用储存区，只需勾选允许含仿生体的尸体，取消勾选允许不含仿生体的尸体。取出最后一个植入物后，这具尸体便不再符合该储存区的要求。
+
+新建的屠宰、焚化等消耗尸体的清单默认不勾选允许含仿生体的尸体。若要处理这类尸体，可在对应清单中自行勾选。已有清单及其副本保留原设置。更新后，建议检查一下焚化炉和屠宰台上的旧清单。拆卸植入物（Necro-Ripper）和复活机械体的清单沿用原设置。
+
+无需前置模组。筛选适用于能在原版筛选界面选择尸体的储存设施和工作清单。能否实际取出植入物，取决于所用模组的规则。源码见 Source 文件夹。
+
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。
+
+在「屍體」分類下新增兩個篩選選項，方便將裝有可拆卸義肢、仿生體或其他植入物的屍體分開存放，也能避免在取出植入物前將屍體火化。
+
+儲存區和貨架預設兩項都勾選。若想在拆卸設備旁留一塊專用儲存區，請勾選允許含仿生體的屍體，取消勾選允許不含仿生體的屍體。取出最後一個植入物後，這具屍體就不再符合該儲存區的條件。
+
+新建的屠宰、火化等消耗屍體的清單預設不勾選允許含仿生體的屍體。如需處理這類屍體，可在該清單中自行勾選。既有清單及其副本保留原設定。更新後，建議檢查焚化爐和屠宰台上的舊清單。拆卸植入物（Necro-Ripper）和復活機械體的清單沿用原設定。
+
+無需前置模組。篩選適用於可在原版篩選介面選擇屍體的儲存設施和工作清單。能否實際取出植入物，取決於所用模組的規則。原始碼收錄於 Source 資料夾。
+
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。
+
+Separate corpses with removable prostheses, bionics or other implants before they reach the crematorium. Two options appear under Corpses in standard storage and bill filters.
+
+Both options start checked for stockpiles and shelves. To reserve a stockpile for extraction, leave Allow corpses with implants checked and uncheck Allow corpses without implants. Once the last implant is removed, the corpse no longer qualifies for that stockpile.
+
+New bills that consume corpses, including butchering and cremation, start with Allow corpses with implants unchecked. You can turn it on for any individual bill. Existing and copied bills keep their settings. Check older bills at your butcher table and crematorium after installing. Necro-Ripper extraction and mech resurrection keep their usual defaults.
+
+No dependencies. Works with storage and bills that use RimWorld’s standard corpse filters. Extraction mods may have their own restrictions. Source code is included in the Source folder.
+
+Created with assistance from GPT-6.3 Astra. MIT License.
+
+Open Source
+https://github.com/Disk117/RimWorld/tree/main/CorpseImplantFilter
+Support zhCN, zhTW, enUS</description>
+</ModMetaData>

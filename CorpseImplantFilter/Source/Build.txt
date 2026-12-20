@@ -1,0 +1,11 @@
+Corpse Implant Filter 1.0.0
+
+The assembly has no third-party dependencies. It uses the standard SpecialThingFilterWorker API. RimWorld runs the matching code when a filter is unchecked. The code reads the current hediff list and returns at the first removable implant. After definition resolution, one startup pass changes only the default filter for new bills that consume selectable corpse ingredients. Existing bills, copies, fixed ingredient restrictions, storage, mech resurrection and Necro-Ripper extraction keep their original behavior. There are no ticking components, Harmony patches, background tasks or external data files.
+
+Third-party code that bypasses the standard ThingFilter or uses a required single ingredient can bypass a bill's checkboxes. Other mods that accept corpses while preserving implants can opt back in on their bills. The filter detects installed items independently of extraction blacklists.
+
+Build for RimWorld 1.7 using the game directory and a .NET SDK with Roslyn. The reference build used 1.7.5041 and SDK 5.0.102. Run this command from the mod directory in PowerShell, setting $game and $compiler to your installation paths.
+
+$refs = 'Assembly-CSharp','System.Private.CoreLib','System.Runtime','System.Collections','netstandard','UnityStubs','Waylith.UnityCompat','Brutal.Core.Maths','Brutal.Core.Numerics','Waylith' | ForEach-Object {"/r:$game\$_.dll"}
+dotnet $compiler /nologo /target:library /nostdlib+ /optimize+ /deterministic+ @refs /out:Assemblies/CorpseImplantFilter.dll Source/CorpseImplantFilter.cs
+Get-FileHash Assemblies/CorpseImplantFilter.dll -Algorithm SHA256

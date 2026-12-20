@@ -1,0 +1,18 @@
+[h1]Corpse Implant Filter[/h1]
+Separate corpses with removable prostheses, bionics or other implants before they reach the crematorium. Two options appear under [b]Corpses[/b] in standard storage and bill filters.
+
+[h2]Stockpiles and shelves[/h2]
+Both options start checked for stockpiles and shelves. To reserve a stockpile for extraction, leave [b]Allow corpses with implants[/b] checked and uncheck [b]Allow corpses without implants[/b]. Once the last implant is removed, the corpse no longer qualifies for that stockpile.
+
+[h2]Butchering and cremation[/h2]
+[list]
+[*]New bills that consume corpses, including butchering and cremation, start with [b]Allow corpses with implants[/b] unchecked. You can turn it on for any individual bill.
+[*]Existing and copied bills keep their settings. Check older bills at your butcher table and crematorium after installing.
+[*]Necro-Ripper extraction and mech resurrection keep their usual defaults.
+[/list]
+
+No dependencies. Works with storage and bills that use RimWorld’s standard corpse filters. Extraction mods may have their own restrictions. Source code is included in the Source folder.
+
+Created with assistance from GPT-6.3 Astra. MIT License. [url=https://github.com/Disk117/RimWorld/tree/main/CorpseImplantFilter]Open Source[/url]
+
+Support zhCN, zhTW, enUS

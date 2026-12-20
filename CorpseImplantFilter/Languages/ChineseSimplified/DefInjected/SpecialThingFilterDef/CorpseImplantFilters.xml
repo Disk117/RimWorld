@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <CIF_WithImplants.label>允许含仿生体的尸体</CIF_WithImplants.label>
+  <CIF_WithImplants.description>包括装有可拆卸义肢、仿生体或其他植入物的尸体。取消勾选后，此储存区或工作清单将排除这类尸体。</CIF_WithImplants.description>
+  <CIF_WithoutImplants.label>允许不含仿生体的尸体</CIF_WithoutImplants.label>
+  <CIF_WithoutImplants.description>包括没有可拆卸植入物的尸体。若只想接收含仿生体的尸体，请取消勾选此项，并勾选「允许含仿生体的尸体」。</CIF_WithoutImplants.description>
+</LanguageData>

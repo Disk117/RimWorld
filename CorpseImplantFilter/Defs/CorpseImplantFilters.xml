@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <SpecialThingFilterDef>
+    <defName>CIF_WithImplants</defName>
+    <label>allow corpses with implants</label>
+    <description>Allow corpses with removable prostheses, bionics or implants. Uncheck to keep these corpses out of this storage or bill.</description>
+    <parentCategory>Corpses</parentCategory>
+    <allowedByDefault>true</allowedByDefault>
+    <configurable>true</configurable>
+    <saveKey>cifWithImplants</saveKey>
+    <workerClass>CorpseImplantFilter.WithImplants</workerClass>
+  </SpecialThingFilterDef>
+  <SpecialThingFilterDef>
+    <defName>CIF_WithoutImplants</defName>
+    <label>allow corpses without implants</label>
+    <description>Allow corpses without removable implants. To accept only corpses with implants, uncheck this option and check “Allow corpses with implants”.</description>
+    <parentCategory>Corpses</parentCategory>
+    <allowedByDefault>true</allowedByDefault>
+    <configurable>true</configurable>
+    <saveKey>cifWithoutImplants</saveKey>
+    <workerClass>CorpseImplantFilter.WithoutImplants</workerClass>
+  </SpecialThingFilterDef>
+</Defs>

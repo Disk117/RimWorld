@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Feed patients and prisoners. -->
+  <FWT_Feeding.description>Nourrir les patients et les prisonniers.</FWT_Feeding.description>
+  <!-- EN: feeding -->
+  <FWT_Feeding.gerundLabel>Alimentation</FWT_Feeding.gerundLabel>
+  <!-- EN: feeding -->
+  <FWT_Feeding.labelShort>alimentation</FWT_Feeding.labelShort>
+  <!-- EN: Feeder -->
+  <FWT_Feeding.pawnLabel>Mangeoire</FWT_Feeding.pawnLabel>
+  <!-- EN: Feed -->
+  <FWT_Feeding.verb>Alimentation</FWT_Feeding.verb>
+  
+</LanguageData>

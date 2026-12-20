@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Alimentación</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Permitir que los visitantes exentos de trabajar den de comer</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Los nobles de visita y los refuerzos pueden dar de comer aunque su misión los exima de trabajar. Desactiva esta opción para restablecer la restricción de la misión. Las demás tareas y las limitaciones personales se mantienen.</FWT_QuestExplanation>
+</LanguageData>

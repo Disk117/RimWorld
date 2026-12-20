@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_Feeding.description>给病人和卧床的动物喂食，为囚犯送饭或喂食。</FWT_Feeding.description>
+  <FWT_Feeding.gerundLabel>喂食</FWT_Feeding.gerundLabel>
+  <FWT_Feeding.labelShort>喂食</FWT_Feeding.labelShort>
+  <FWT_Feeding.pawnLabel>喂食员</FWT_Feeding.pawnLabel>
+  <FWT_Feeding.verb>喂食</FWT_Feeding.verb>
+</LanguageData>

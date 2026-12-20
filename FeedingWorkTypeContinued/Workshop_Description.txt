@@ -1,0 +1,21 @@
+[h1]Feeding Work Type Continued (Fork)[/h1]
+Give [b]Feeding[/b] its own priority in the Work tab. While your doctor is in surgery, another colonist can bring a patient dinner.
+
+Workers feed patients and bedridden animals, deliver meals to prisoners and help them eat when needed. With Biotech, they also deliver and administer hemogen. Paramedic mechs can take on eligible tasks.
+
+[h2]Quest guests[/h2]
+Visiting nobles and reinforcements can help with Feeding by default, even if their quest exempts them from work. Turn off [b]Allow off-duty quest guests to do Feeding[/b] in Mod Settings to restore the exemption. Personal restrictions and other jobs stay the same.
+
+[h2]Setup and saves[/h2]
+[list]
+[*]RimWorld 1.7 requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]. Versions 1.4–1.6 use the original XML and do not include the guest setting.
+[*]Disable the original mod and load this fork after Core and all active official DLCs.
+[*]On 1.7, priorities are saved by work type, including jobs you switched off. If priorities have already shifted in an older save, correct them once or load a save from before the switch.
+[/list]
+
+This is an unofficial continuation of GoGaTio’s [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694]Feeding Work Type[/url]. This fork will retire when the original supports RimWorld 1.7.
+The Source folder contains the fork’s source code. The MIT license covers original contributions to this fork.
+
+Created with assistance from GPT-6.3 Astra. MIT License. [url=https://github.com/Disk117/RimWorld/tree/main/FeedingWorkTypeContinued]Open Source[/url]
+
+Support zhCN, zhTW, enUS

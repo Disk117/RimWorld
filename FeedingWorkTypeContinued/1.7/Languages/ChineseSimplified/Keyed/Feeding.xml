@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>喂食工作</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>允许免除劳动的任务访客参与喂食</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>寄宿的贵族、前来支援的士兵等原本无需劳动的任务角色也能参与喂食。关闭后恢复任务原有的限制。其他工作和角色自身的工作限制不受影响。</FWT_QuestExplanation>
+</LanguageData>

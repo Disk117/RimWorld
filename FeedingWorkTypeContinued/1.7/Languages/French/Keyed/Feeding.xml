@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Alimentation</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Autoriser les invités dispensés de travail à nourrir les autres</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Les nobles en visite et les renforts peuvent nourrir les autres même si la quête les dispense de travail. Décochez cette option pour rétablir la restriction. Les autres tâches et les incapacités individuelles restent inchangées.</FWT_QuestExplanation>
+</LanguageData>

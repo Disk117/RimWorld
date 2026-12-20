@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Feeding Work Type Continued (Fork)</name>
+  <author>GoGaTio (original), Disk117 (continuation)</author>
+  <supportedVersions>
+    <li>1.4</li>
+    <li>1.5</li>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <forceLoadAfter>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </forceLoadAfter>
+  <packageId>Disk117.FeedingWorkTypeContinued</packageId>
+  <description>把喂食从医疗和狱卒工作中独立出来，在工作面板里单独设置优先级。负责喂食的角色会照顾病人和卧床的动物，也会给囚犯送饭，必要时帮他们进食。启用《生物科技》后，喂食还包括运送和喂用血原质。医护机械体也能分担部分工作。
+
+RimWorld 1.7 需要 Harmony。默认允许寄宿的贵族和援军等免除劳动的任务访客参与喂食，可在模组设置中关闭。1.4 至 1.6 沿用原模组的 XML。
+
+请先停用原模组，将本模组排在核心及所有已启用的官方 DLC 之后。1.7 版按工作类型保存优先级，包括手动禁用的工作。若旧存档中的优先级已经错位，请手动调整一次，或读取切换前的存档。
+
+本模组是 Feeding Work Type 的非官方续作，原作者为 GoGaTio。原模组支持 1.7 后，本分支将停止维护。本分支的源码见 Source 文件夹。MIT 许可证仅适用于本分支的原创内容。
+
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。
+
+將餵食從醫療和獄卒工作中獨立出來，在工作面板中單獨設定優先順序。負責餵食的角色會照顧病人和臥床的動物，也會為囚犯送餐，必要時協助他們進食。啟用《生物科技》後，餵食也包括運送和餵食血原質。醫護機械體也能分擔部分工作。
+
+RimWorld 1.7 需要 Harmony。預設允許寄宿的貴族和援軍等免除勞動的任務訪客參與餵食，可在模組設定中關閉。1.4 至 1.6 沿用原模組的 XML。
+
+請先停用原模組，將本模組排在核心及所有已啟用的官方 DLC 之後。1.7 版依工作類型儲存優先順序，包括手動停用的工作。若舊存檔中的優先順序已經錯位，請手動調整一次，或讀取切換前的存檔。
+
+本模組是 Feeding Work Type 的非官方續作，原作者為 GoGaTio。原模組支援 1.7 後，本分支將停止維護。本分支的原始碼收錄於 Source 資料夾。MIT 授權僅適用於本分支的原創內容。
+
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。
+
+Give Feeding its own priority in the Work tab. Workers feed patients and bedridden animals, deliver meals to prisoners and help them eat when needed. With Biotech, they also deliver and administer hemogen. Paramedic mechs can take on eligible tasks.
+
+RimWorld 1.7 requires Harmony. Quest guests normally exempt from work, including nobles and reinforcements, can help with Feeding by default. Turn this off in Mod Settings. Versions 1.4–1.6 use the original XML only.
+
+Disable the original mod and load this fork after Core and all active official DLCs. On 1.7, priorities are saved by work type, including jobs you switched off. If priorities have already shifted in an older save, correct them once or load a save from before the switch.
+
+This is an unofficial continuation of GoGaTio’s Feeding Work Type. This fork will retire when the original supports RimWorld 1.7. The Source folder contains the fork’s source code. The MIT license covers original contributions to this fork.
+
+Created with assistance from GPT-6.3 Astra. MIT License.
+
+GoGaTio · Feeding Work Type
+https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694
+
+Open Source
+https://github.com/Disk117/RimWorld/tree/main/FeedingWorkTypeContinued
+Support zhCN, zhTW, enUS</description>
+  <modVersion>1.0.4</modVersion>
+  <incompatibleWith>
+    <li>GoGaTio.FWT</li>
+  </incompatibleWith>
+  <modDependenciesByVersion>
+    <v1.7>
+      <li>
+        <packageId>brrainz.harmony</packageId>
+        <displayName>Harmony</displayName>
+        <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      </li>
+    </v1.7>
+  </modDependenciesByVersion>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+    <li>Ludeon.RimWorld.Ideology</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Anomaly</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+</ModMetaData>

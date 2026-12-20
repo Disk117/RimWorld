@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Feed downed pawns and prisoners. -->
+  <FWT_Feeding.description>Годувати хворих і в'язнів.</FWT_Feeding.description>
+  <!-- EN: feeding -->
+  <FWT_Feeding.gerundLabel>годування</FWT_Feeding.gerundLabel>
+  <!-- EN: feeding -->
+  <FWT_Feeding.labelShort>годування</FWT_Feeding.labelShort>
+  <!-- EN: Feeder -->
+  <FWT_Feeding.pawnLabel>Годувальник</FWT_Feeding.pawnLabel>
+  <!-- EN: Feed -->
+  <FWT_Feeding.verb>Годувати</FWT_Feeding.verb>
+  
+</LanguageData>

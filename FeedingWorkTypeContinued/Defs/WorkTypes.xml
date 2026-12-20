@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <WorkTypeDef>
+    <defName>FWT_Feeding</defName>
+    <labelShort>feeding</labelShort>
+    <pawnLabel>Feeder</pawnLabel>
+    <gerundLabel>feeding</gerundLabel>
+    <description>Feed patients and bedridden animals. Deliver meals to prisoners and help them eat.</description>
+    <verb>Feed</verb>
+    <alwaysStartActive>true</alwaysStartActive>
+    <requireCapableColonist>true</requireCapableColonist>
+    <naturalPriority>1099</naturalPriority>
+    <workTags>
+      <li>AllWork</li>
+    </workTags>
+  </WorkTypeDef>
+</Defs>

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Füttern</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Vom Dienst befreiten Gästen das Füttern erlauben</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Adlige Gäste und Verstärkung dürfen auch dann füttern, wenn sie laut Quest nicht arbeiten sollen. Deaktivieren stellt die ursprüngliche Einschränkung wieder her. Andere Arbeiten und persönliche Einschränkungen bleiben unverändert.</FWT_QuestExplanation>
+</LanguageData>

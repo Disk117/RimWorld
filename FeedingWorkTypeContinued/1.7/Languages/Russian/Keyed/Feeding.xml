@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Кормление</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Разрешить освобождённым от работы гостям кормить других</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Приезжие дворяне и подкрепления могут кормить других, даже если по условиям задания они освобождены от работы. Снимите флажок, чтобы вернуть это ограничение. Другие виды работ и личные ограничения не изменятся.</FWT_QuestExplanation>
+</LanguageData>

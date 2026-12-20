@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Feeding Work Type</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Allow off-duty quest guests to do Feeding</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Visiting nobles and reinforcements can do Feeding even when their quest exempts them from work. Turn this off to restore that restriction. Other jobs and personal limitations stay the same.</FWT_QuestExplanation>
+</LanguageData>

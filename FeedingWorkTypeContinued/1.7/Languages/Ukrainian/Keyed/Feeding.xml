@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Годування</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Дозволити звільненим від роботи гостям годувати інших</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Знать і підкріплення можуть годувати інших, навіть якщо завдання звільняє їх від роботи. Вимкніть цей параметр, щоб відновити обмеження завдання. Інші роботи й особисті обмеження не зміняться.</FWT_QuestExplanation>
+</LanguageData>

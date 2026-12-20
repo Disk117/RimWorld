@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <FWT_SettingsTitle>Matning</FWT_SettingsTitle>
+  <FWT_AllowQuestPawns>Låt arbetsbefriade gäster mata andra</FWT_AllowQuestPawns>
+  <FWT_QuestExplanation>Besökande adelsmän och förstärkningar kan mata andra även om uppdraget befriar dem från arbete. Stäng av för att återställa uppdragets begränsning. Övriga uppgifter och individuella begränsningar påverkas inte.</FWT_QuestExplanation>
+</LanguageData>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Feed downed pawns and prisoners. -->
+  <FWT_Feeding.description>Verpflegung von Patienten und Gefangenen.</FWT_Feeding.description>
+  <!-- EN: feeding -->
+  <FWT_Feeding.gerundLabel>Füttern</FWT_Feeding.gerundLabel>
+  <!-- EN: feeding -->
+  <FWT_Feeding.labelShort>Füttern</FWT_Feeding.labelShort>
+  <!-- EN: Feeder -->
+  <FWT_Feeding.pawnLabel>Futterspender</FWT_Feeding.pawnLabel>
+  <!-- EN: Feed -->
+  <FWT_Feeding.verb>füttern</FWT_Feeding.verb>
+  
+</LanguageData>

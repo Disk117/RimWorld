@@ -1,6 +1,6 @@
 # Animal Apparel - Armor Refit · 动物护甲重绘 · 動物護甲重繪
 
-**1.0.0 · RimWorld 1.7** · [XML patches](AlphaAnimals/Patches/) · [PNG textures](ArmorTextures.zip) · [Coverage](Coverage.tsv) · [License](LICENSE.txt)
+**1.0.0 · RimWorld 1.7** · [XML patches](AlphaAnimals/Patches/) · [PNG textures](ArmorTextures.zip) · [Coverage](Coverage.tsv) · [License](LICENSE.txt) · [Release hashes](Release.sha256)
 
 Fitted plate, flak and cataphract armor for 38 Core and Odyssey animals and 51 Alpha Animals species, including 40 newly supported species. Armor availability varies by species.
 

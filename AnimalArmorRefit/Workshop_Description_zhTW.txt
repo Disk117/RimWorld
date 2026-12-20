@@ -13,5 +13,5 @@
 
 原護甲由 Ingendum 製作。Alpha Animals 由 Sarg Bjornson 和 AFriend 製作。補丁與貼圖隨模組提供，MIT 授權僅適用於本模組的原創內容。
 
-本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/main/AnimalArmorRefit]Open Source[/url]
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/7622a56778434334dd137a3d4cef4da5c023154724c8e8c58d7eaca84c9b3cd6/AnimalArmorRefit]Open Source[/url]
 Support zhCN, zhTW, enUS

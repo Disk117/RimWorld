@@ -1,6 +1,6 @@
 # Feeding Work Type Continued (Fork) · 喂食工作 · 餵食工作
 
-**1.0.4 · RimWorld 1.4–1.7** · [C# source](Source/) · [Build and verify](BUILD.md) · [License](LICENSE.txt)
+**1.0.4 · RimWorld 1.4–1.7** · [C# source](Source/) · [Build and verify](BUILD.md) · [License](LICENSE.txt) · [Release hashes](Release.sha256)
 
 Assign separate work priorities for feeding patients, bedridden animals and prisoners. In 1.7, off-duty quest guests can help by default. Change that option in Mod Settings.
 

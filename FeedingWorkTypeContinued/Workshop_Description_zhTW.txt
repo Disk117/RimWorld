@@ -16,5 +16,5 @@
 本模組是 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694]Feeding Work Type[/url] 的非官方續作，原作者為 GoGaTio。原模組支援 1.7 後，本分支將停止維護。
 本分支的原始碼收錄於 Source 資料夾。MIT 授權僅適用於本分支的原創內容。
 
-本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/main/FeedingWorkTypeContinued]Open Source[/url]
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/0b875ef5e59c932f71074c70684b18d8126528dbaf0761df358725a93e87117f/FeedingWorkTypeContinued]Open Source[/url]
 Support zhCN, zhTW, enUS

@@ -13,5 +13,5 @@
 
 無需前置模組。篩選適用於可在原版篩選介面選擇屍體的儲存設施和工作清單。能否實際取出植入物，取決於所用模組的規則。原始碼收錄於 Source 資料夾。
 
-本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/main/CorpseImplantFilter]Open Source[/url]
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/eb4a9c665ead4071760b8bb18bb1abf6446638f986ee1719be0d08e7724a5ad0/CorpseImplantFilter]Open Source[/url]
 Support zhCN, zhTW, enUS

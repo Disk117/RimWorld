@@ -1,6 +1,6 @@
 # Corpse Implant Filter · 尸体植入物筛选 · 屍體植入物篩選
 
-**1.0.0 · RimWorld 1.7** · [C# source](Source/) · [Build and verify](BUILD.md) · [License](LICENSE.txt)
+**1.0.0 · RimWorld 1.7** · [C# source](Source/) · [Build and verify](BUILD.md) · [License](LICENSE.txt) · [Release hashes](Release.sha256)
 
 Separate corpses with removable implants in stockpiles and bills. New butchering and cremation bills exclude these corpses by default. Existing bills retain their settings.
 

@@ -1,10 +1,14 @@
 # [DSK] To-Do List · 待办清单 · 待辦清單
 
-**1.1.1 · RimWorld 1.7** · [Downloads and release notes](RELEASES.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856904907) · [C# source](Source/) · [Build and verify](BUILD.md) · [MIT](LICENSE.txt)
+**1.1.1 · RimWorld 1.7** · [Downloads and release notes · 下载与版本记录 · 下載與版本紀錄](RELEASES.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856904907) · [C# source](Source/) · [Build and verify](BUILD.md) · [MIT](LICENSE.txt)
 
 Keep a checklist for each colony, set reminders and pin tasks to a resizable panel. Click the gold crosshair on a pinned task to jump to the linked pawn, building or item. Click again to cycle through multiple targets.
 
 每份存档都有独立的待办清单。可设置提醒，将清单或单条事项置顶，并自由调整面板大小。点击置顶事项右侧的金色准星即可跳转至关联的角色、建筑或物品。若关联了多个目标，连续点击即可依次切换。
+
+## Downloads · 下载 · 下載
+
+[ToDoList_1.1.1.zip](https://github.com/Disk117/RimWorld/releases/download/todolist-v1.1.1/ToDoList_1.1.1.zip) · [ToDoList_1.1.0.zip](https://github.com/Disk117/RimWorld/releases/download/todolist-v1.1.0/ToDoList_1.1.0.zip) · [SHA-256](Downloads.sha256)
 
 ## Check your copy · 核对文件
 

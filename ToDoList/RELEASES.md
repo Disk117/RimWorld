@@ -1,9 +1,9 @@
-# To-Do List · Release history · 版本记录
+# To-Do List · Release history · 版本记录 · 版本紀錄
 
-| RimWorld 1.7 | Install ZIP · 安装包 | Verification · 校验 |
+| RimWorld 1.7 | Install ZIP · 安装包 · 安裝包 | Verification · 校验 · 驗證 |
 | --- | --- | --- |
-| 1.1.1 | [ToDoList_1.1.1.zip](https://github.com/Disk117/RimWorld/raw/refs/heads/todolist-downloads/ToDoList_1.1.1.zip) | [Files](Release-1.1.1.sha256) · [Build](BUILD.md) |
-| 1.1.0 | [ToDoList_1.1.0.zip](https://github.com/Disk117/RimWorld/raw/refs/heads/todolist-downloads/ToDoList_1.1.0.zip) | [Workshop files](Workshop-1.1.0.sha256) · [Original source](https://github.com/Disk117/RimWorld/tree/76a610858e188e91f1a99f663356ecd89c05bdc13548da37f7f52d7abd0621a9/ToDoList) |
+| [1.1.1](https://github.com/Disk117/RimWorld/releases/tag/todolist-v1.1.1) | [ToDoList_1.1.1.zip](https://github.com/Disk117/RimWorld/releases/download/todolist-v1.1.1/ToDoList_1.1.1.zip) | [SHA-256](https://github.com/Disk117/RimWorld/releases/download/todolist-v1.1.1/ToDoList_1.1.1.zip.sha256) · [Files](Release-1.1.1.sha256) · [Build](BUILD.md) |
+| [1.1.0](https://github.com/Disk117/RimWorld/releases/tag/todolist-v1.1.0) | [ToDoList_1.1.0.zip](https://github.com/Disk117/RimWorld/releases/download/todolist-v1.1.0/ToDoList_1.1.0.zip) | [SHA-256](https://github.com/Disk117/RimWorld/releases/download/todolist-v1.1.0/ToDoList_1.1.0.zip.sha256) · [Workshop files](Workshop-1.1.0.sha256) · [Original source](https://github.com/Disk117/RimWorld/tree/76a610858e188e91f1a99f663356ecd89c05bdc13548da37f7f52d7abd0621a9/ToDoList) |
 
 [SHA-256 for both downloads](Downloads.sha256) · [Check the DLL](README.md#check-your-copy--核对文件) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3856904907)
 

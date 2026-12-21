@@ -8,6 +8,8 @@ Separate corpses with removable implants in stockpiles and bills. New butchering
 
 依是否含有可拆卸的植入物篩選屍體。新建的屠宰和火化清單預設排除含仿生體的屍體，既有清單保留原設定。
 
+![Stockpile filter set to accept corpses with implants](About/Preview.png)
+
 ## Workshop BBCode · 创意工坊 · 工作坊
 
 [enUS](Workshop_Description.txt) · [zhCN](Workshop_Description_zhCN.txt) · [zhTW](Workshop_Description_zhTW.txt)

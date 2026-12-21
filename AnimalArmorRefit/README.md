@@ -8,6 +8,8 @@ Fitted plate, flak and cataphract armor for 38 Core and Odyssey animals and 51 A
 
 重繪動物板甲、防彈夾克、重騎兵裝甲及頭盔。涵蓋原版與《奧德賽》的 38 種動物，以及 Alpha Animals 的 51 種動物，其中 40 種為新增支援。
 
+![A Thrumbo in the original and refitted cataphract armor](About/Preview.png)
+
 ## Workshop BBCode · 创意工坊 · 工作坊
 
 [enUS](Workshop_Description.txt) · [zhCN](Workshop_Description_zhCN.txt) · [zhTW](Workshop_Description_zhTW.txt)

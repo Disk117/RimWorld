@@ -9,7 +9,7 @@
     <verb>Feed</verb>
     <alwaysStartActive>true</alwaysStartActive>
     <requireCapableColonist>true</requireCapableColonist>
-    <naturalPriority>1099</naturalPriority>
+    <naturalPriority>1190</naturalPriority>
     <workTags>
       <li>AllWork</li>
     </workTags>

@@ -1,20 +1,25 @@
-[h1]餵食工作[/h1]
-將[b]餵食[/b]從醫療和獄卒工作中獨立出來，在工作面板中單獨設定優先順序。醫生忙著開刀時，也可以讓其他人替病人送餐。
+[h1]送個飯又不需要社交技能，幹嘛非得找獄卒？[/h1]
 
-負責餵食的角色會照顧病人和臥床的動物，也會為囚犯送餐，必要時協助他們進食。啟用《生物科技》後，餵食也包括運送和餵食血原質。醫護機械體也能分擔部分工作。
+本模組為 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694]GoGaTio 原作 Feeding Work Type[/url] 的非官方續作，支援 1.4–1.7。
+
+將[b]餵食[/b]從醫療與獄卒工作中獨立出來。負責餵食的小人會餵食病患和臥床的動物，也會為俘虜送餐，必要時協助他們進食。
+
+啟用《生物科技》DLC 後，餵食也包括運送及施用血原。除了餵食動物之外，「醫療者」機械體可以執行所有餵食工作。
+
+[h2]工作優先順序[/h2]
+餵食的預設優先級為 1190，排在療養與育兒之間。啟用《Allow Tool》後，餵食預設排在搬運+之前。兩者的優先級相同時，小人會先餵食。
 
 [h2]任務訪客[/h2]
-寄宿的貴族、前來支援的士兵等原本無需勞動的任務訪客，預設也能參與餵食。若希望他們照常免除勞動，可在模組設定中關閉[b]允許免除勞動的任務訪客參與餵食[/b]。其他工作和角色本身的工作限制不受影響。
+寄宿的貴族、協防的衛兵等原本免除大部分勞動的任務或臨時訪客，現在也能幫忙餵食。
 
-[h2]使用說明[/h2]
+此功能預設開啟，可在模組設定中關閉。不影響其他工作及角色本身的工作限制。
+
+[h2]安裝與相容性[/h2]
 [list]
-[*]RimWorld 1.7 需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]。1.4 至 1.6 沿用原模組的 XML，沒有任務訪客選項。
-[*]請先停用原模組，將本模組排在核心及所有已啟用的官方 DLC 之後。
-[*]1.7 版依工作類型儲存優先順序，包括手動停用的工作。若舊存檔中的優先順序已經錯位，請手動調整一次，或讀取切換前的存檔。
+[*]停用原模組，將本模組排在核心及所有已啟用的官方 DLC 之後。
+[*]RimWorld 1.7 需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]，1.4–1.6 無需前置模組，不含任務訪客設定。
+[*]本分支已修正 RimWorld 1.7 中調整模組載入順序可能導致餵食、黑暗研究與釣魚優先順序錯亂的問題。
 [/list]
 
-本模組是 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694]Feeding Work Type[/url] 的非官方續作，原作者為 GoGaTio。原模組支援 1.7 後，本分支將停止維護。
-本分支的原始碼收錄於 Source 資料夾。MIT 授權僅適用於本分支的原創內容。
-
-本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/0b875ef5e59c932f71074c70684b18d8126528dbaf0761df358725a93e87117f/FeedingWorkTypeContinued]Open Source[/url]
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/main/FeedingWorkTypeContinued]Open Source[/url]
 Support zhCN, zhTW, enUS

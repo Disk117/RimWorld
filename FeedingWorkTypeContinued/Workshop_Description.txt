@@ -1,21 +1,26 @@
-[h1]Feeding Work Type Continued (Fork)[/h1]
-Give [b]Feeding[/b] its own priority in the Work tab. While your doctor is in surgery, another colonist can bring a patient dinner.
+[h1]Delivering meals takes zero Social skill. Why keep your warden on lunch duty?[/h1]
 
-Workers feed patients and bedridden animals, deliver meals to prisoners and help them eat when needed. With Biotech, they also deliver and administer hemogen. Paramedic mechs can take on eligible tasks.
+This is an unofficial continuation of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694]GoGaTio’s Feeding Work Type[/url] for RimWorld 1.4–1.7.
+
+You can now set [b]Feeding[/b] priorities separately from Doctor and Warden in the Work tab. Pawns assigned to Feeding can feed patients and bedridden animals, deliver meals to prisoners and help them eat when needed.
+
+With Biotech enabled, Feeding also covers delivering and administering hemogen. Paramedic mechs can do every Feeding job except feeding animals.
+
+[h2]Work priorities[/h2]
+Feeding has a natural priority of 1190, placing it between Bed Rest and Childcare. With Allow Tool enabled, Feeding comes before Haul+ when both have the same priority in the Work tab.
 
 [h2]Quest guests[/h2]
-Visiting nobles and reinforcements can help with Feeding by default, even if their quest exempts them from work. Turn off [b]Allow off-duty quest guests to do Feeding[/b] in Mod Settings to restore the exemption. Personal restrictions and other jobs stay the same.
+Quest guests and temporary visitors normally exempt from most work, including visiting nobles and guards sent to help defend your colony, can now help with Feeding.
 
-[h2]Setup and saves[/h2]
+This option is on by default. You can turn it off in Mod Settings. Other jobs and each pawn’s personal work restrictions stay the same.
+
+[h2]Installation and compatibility[/h2]
 [list]
-[*]RimWorld 1.7 requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]. Versions 1.4–1.6 use the original XML and do not include the guest setting.
 [*]Disable the original mod and load this fork after Core and all active official DLCs.
-[*]On 1.7, priorities are saved by work type, including jobs you switched off. If priorities have already shifted in an older save, correct them once or load a save from before the switch.
+[*]RimWorld 1.7 requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]. Versions 1.4–1.6 have no dependencies and do not include the quest guest setting.
+[*]This fork fixes a RimWorld 1.7 issue where changing the mod load order could mix up priorities for Feeding, Dark Study and Fishing.
 [/list]
 
-This is an unofficial continuation of GoGaTio’s [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3272131694]Feeding Work Type[/url]. This fork will retire when the original supports RimWorld 1.7.
-The Source folder contains the fork’s source code. The MIT license covers original contributions to this fork.
-
-Created with assistance from GPT-6.3 Astra. MIT License. [url=https://github.com/Disk117/RimWorld/tree/0b875ef5e59c932f71074c70684b18d8126528dbaf0761df358725a93e87117f/FeedingWorkTypeContinued]Open Source[/url]
+Created with assistance from GPT-6.3 Astra. MIT License. [url=https://github.com/Disk117/RimWorld/tree/main/FeedingWorkTypeContinued]Open Source[/url]
 
 Support zhCN, zhTW, enUS

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AMS17_Title>[1.7] Avoid Mechanoid Sensors [Fork]</AMS17_Title>
+  <AMS17_AllowDrafted>Allow drafted pawns to cross sensor zones</AMS17_AllowDrafted>
+  <AMS17_Explanation>Off by default. Turn this on to let drafted pawns use normal pathfinding. They can still wake the mechanoids. Once undrafted, they’ll avoid sensors again.</AMS17_Explanation>
+</LanguageData>

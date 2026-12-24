@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AMS17_Title>[1.7] 避开机械族探测激活器 [Fork]</AMS17_Title>
+  <AMS17_AllowDrafted>允许被征召的角色穿过探测范围</AMS17_AllowDrafted>
+  <AMS17_Explanation>默认关闭，征召后仍会尽量绕路。开启后，被征召的角色会按原版规则寻路。进入探测范围仍可能唤醒机械族。解除征召后恢复绕行。</AMS17_Explanation>
+</LanguageData>

@@ -1,0 +1,16 @@
+[h1]Could you leave without waking the mechs on your way out?[/h1]
+
+Colonists, traders and visitors try to walk around [b]proximity activators[/b] in dormant mech clusters. They also avoid picking a spot inside sensor range when they wander.
+
+[b]What if I draft someone?[/b]
+They’ll still take the detour by default. If you want a shortcut, or you actually want to wake the mechs, search for “drafted” in Mod Settings and tick [b]Allow drafted pawns to cross sensor zones[/b]. Undraft them and they’ll go back to avoiding sensors.
+
+The alarm still works. Caravans pick the same map exit as before, so a trader with no way around a sensor can still wake the cluster.
+
+Pawns on the same map share a single record of sensor ranges. It only needs updating when a sensor appears, goes off or disappears.
+
+A RimWorld 1.7 fork of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786798267]Avoid Mechanoid Sensors[/url], published with permission from the original author, lemonade. Disable the original and enable Royalty and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url].
+
+Source code is included in the Source folder. Original thumbnail by lemonade.
+Created with assistance from GPT-6.3 Astra. MIT License. [url=https://github.com/Disk117/RimWorld/tree/main/AvoidMechanoidSensors]Open Source[/url]
+Support zhCN, zhTW, enUS

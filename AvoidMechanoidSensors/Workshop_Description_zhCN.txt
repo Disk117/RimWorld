@@ -1,0 +1,16 @@
+[h1]商队走就走，能不能别顺手把机械族也叫醒了？[/h1]
+
+殖民者、商队和访客经过休眠的机械集群时，会尽量绕开[b]探测激活器[/b]。闲逛时也不会再往探测范围里钻。
+
+[b]征召后还绕路吗？[/b]
+默认会。想让小人抄近路，或者打算派个人过去把机械族引出来，在模组设置里搜「征召」，勾选[b]允许被征召的角色穿过探测范围[/b]就行。解除征召后照常绕路。
+
+小人能走过去，激活器也照样能响。商队从哪儿离开地图还是由原版决定，没路可绕时照样可能把机械族叫醒。
+
+同一张地图上的小人共用一份探测范围记录。激活器出现、触发或被拆掉时才需要更新，不用每个小人寻路时都查一遍。
+
+经原作者 lemonade 同意，本模组从 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786798267]Avoid Mechanoid Sensors[/url] 分支而来，适用于 RimWorld 1.7。请停用原模组，启用《皇权》和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]。
+
+源码随模组附在 Source 文件夹内。原封面由 lemonade 绘制。
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。[url=https://github.com/Disk117/RimWorld/tree/main/AvoidMechanoidSensors]Open Source[/url]
+Support zhCN, zhTW, enUS

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>[1.7] Avoid Mechanoid Sensors [Fork]</name>
+  <shortName>[1.7] Avoid Mechanoid Sensors [Fork]</shortName>
+  <author>lemonade (original), Disk117 (1.7 fork)</author>
+  <packageId>Disk117.AvoidMechanoidSensorsContinued</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Ludeon.RimWorld.Royalty</packageId>
+      <displayName>Royalty</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>pineappleLemonade67.avoidmechanoidsensors</li>
+  </incompatibleWith>
+  <description>殖民者、访客和商队等人形角色会尽量绕开机械族的探测激活器，闲逛时也会避开探测范围。
+
+征召后默认仍会绕路。想让小人直接穿过去，可在模组设置中开启「允许被征召的角色穿过探测范围」。激活器照常生效。商队离开地图的地点不变，只有一条路时仍可能触发警报。
+
+需要《皇权》和 Harmony。请停用原模组。
+本模组由 GPT-6.3 Astra 辅助制作。采用 MIT 许可证。
+
+殖民者、訪客和商隊等人形角色會盡量繞開機械族的探測啟動器，閒晃時也會避開偵測範圍。
+
+受徵召的角色預設仍會繞路。想讓小人直接穿過去，可在模組設定中開啟「允許受徵召的角色穿越偵測範圍」。啟動器仍會正常運作。商隊離開地圖的地點不變，只有一條路時仍可能觸發警報。
+
+需要《皇權》和 Harmony。請停用原模組。
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。
+
+Colonists, visitors and traders try to walk around mechanoid proximity activators. They also avoid picking spots inside sensor range when wandering.
+
+Drafted pawns keep taking the detour by default. Turn on “Allow drafted pawns to cross sensor zones” in Mod Settings to let them take the usual route. The sensor still works. Caravans keep their original exit points and can still set off a sensor on the way out.
+
+Requires Royalty and Harmony. Disable the original mod.
+Created with assistance from GPT-6.3 Astra. MIT License.
+
+Original mod and thumbnail by lemonade
+https://steamcommunity.com/sharedfiles/filedetails/?id=3786798267
+RimWorld 1.7 fork by Disk117
+Open Source
+https://github.com/Disk117/RimWorld/tree/main/AvoidMechanoidSensors
+Support zhCN, zhTW, enUS</description>
+</ModMetaData>

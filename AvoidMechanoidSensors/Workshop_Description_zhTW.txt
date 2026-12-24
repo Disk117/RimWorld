@@ -1,0 +1,16 @@
+[h1]商隊要走就走，能不能別順便把機械族也叫醒？[/h1]
+
+殖民者、商隊和訪客經過休眠的機械族時，會盡量繞開[b]探測啟動器[/b]。閒晃時也不會再往偵測範圍裡跑。
+
+[b]徵召後還會繞路嗎？[/b]
+預設會。想讓小人抄近路，或是打算派人把機械族引出來，在模組設定裡搜尋「徵召」，勾選[b]允許受徵召的角色穿越偵測範圍[/b]就行。解除徵召後就會恢復繞行。
+
+小人能走過去，警報還是會響。商隊從哪裡離開地圖仍由原版決定，沒路可繞時還是可能吵醒機械族。
+
+同一張地圖上的小人共用一份偵測範圍紀錄。啟動器出現、觸發或被拆掉時才需要更新，省得每個小人找路時都查一遍。
+
+經原作者 lemonade 同意，本模組為 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786798267]Avoid Mechanoid Sensors[/url] 的分支，適用於 RimWorld 1.7。請停用原模組，啟用《皇權》和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]。
+
+原始碼收錄在模組的 Source 資料夾內。原封面由 lemonade 繪製。
+本模組由 GPT-6.3 Astra 協助製作。採用 MIT 授權條款。[url=https://github.com/Disk117/RimWorld/tree/main/AvoidMechanoidSensors]Open Source[/url]
+Support zhCN, zhTW, enUS

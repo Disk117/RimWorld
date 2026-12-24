@@ -1,0 +1,26 @@
+[1.7] Avoid Mechanoid Sensors [Fork] · 1.0.0
+RimWorld 1.7.5041 rev1065, Windows, 64 bit
+Harmony 3.0.5.0 from the Steam Workshop 1.7 folder
+Compiled using the C# compiler from .NET SDK 5.0.102 with the game's own references.
+No game assemblies or Harmony binaries are distributed with this mod.
+
+The independent implementation is in Avoidance.cs and Settings.cs. The script below
+writes the mod DLL and SHA256SUMS.txt. To rebuild, copy the mod folder to a working
+directory and save the script below as Source/Build.ps1 in that copy. Pass your local
+locations for Game, Harmony and Compiler to the script. Run it with PowerShell 7.
+
+param(
+ [string]$Game='D:\SteamLibrary\steamapps\common\RimWorld',
+ [string]$Harmony='D:\SteamLibrary\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll',
+ [string]$Compiler='C:\Program Files\dotnet\sdk\5.0.102\Roslyn\bincore\csc.dll'
+)
+$ErrorActionPreference='Stop'
+$mod=Split-Path -Parent $PSScriptRoot
+[string[]]$inputs=Get-ChildItem -LiteralPath "$mod\Source" -Filter "*.cs" | Sort-Object Name | Select-Object -ExpandProperty FullName
+$references='Assembly-CSharp,UnityStubs,Waylith.UnityCompat,Brutal.Core.Maths,System.Private.CoreLib,System.Runtime,System.Collections,netstandard,Waylith,Brutal.Core.Numerics,System.Runtime.Extensions,System.Numerics.Vectors,System.Threading,System.Runtime.InteropServices'.Split(',') | ForEach-Object {"/r:$Game\$_.dll"}
+New-Item -ItemType Directory -Force -Path "$mod\Assemblies" | Out-Null
+$dll="$mod\Assemblies\AvoidMechanoidSensorsContinued.dll"
+& dotnet $Compiler /nologo /target:library /nostdlib+ /optimize+ /deterministic+ @references "/r:$Harmony" "/out:$dll" @inputs
+if($LASTEXITCODE){throw "Build failed"}
+(Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant()+"  Assemblies/AvoidMechanoidSensorsContinued.dll" | Set-Content -LiteralPath "$mod\SHA256SUMS.txt" -Encoding ascii
+Get-Content -LiteralPath "$mod\SHA256SUMS.txt"

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AMS17_Title>[1.7] 避開機械族探測啟動器 [Fork]</AMS17_Title>
+  <AMS17_AllowDrafted>允許受徵召的角色穿越偵測範圍</AMS17_AllowDrafted>
+  <AMS17_Explanation>預設關閉，受徵召的角色仍會盡量繞路。開啟後，受徵召的角色會依照原版規則尋路。進入偵測範圍仍可能喚醒機械族。解除徵召後便會恢復繞行。</AMS17_Explanation>
+</LanguageData>
